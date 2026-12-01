@@ -1,108 +1,211 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portofolio Dea Almira</title>
+    <title>Portofolio Dea Almira Indiastuti</title>
+
     <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
         body {
             font-family: Arial, sans-serif;
-            margin: 0;
-            background: #f4f3fa;
+            background: #f7f5fc;
             color: #333;
+            line-height: 1.6;
         }
 
         header {
-            background: linear-gradient(135deg, #6546a5, #9273d1);
+            background: linear-gradient(135deg, #60439b, #9473ce);
             color: white;
             text-align: center;
-            padding: 55px 20px;
+            padding: 65px 20px;
         }
 
         header h1 {
-            font-size: 32px;
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 17px;
+        }
+
+        nav {
+            background: white;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 2px 8px #ddd;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: #60439b;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #a17cdd;
         }
 
         .container {
-            max-width: 900px;
-            margin: 30px auto;
-            padding: 20px;
+            max-width: 1000px;
+            margin: 35px auto;
+            padding: 0 20px;
         }
 
         .card {
             background: white;
-            padding: 20px;
-            margin-bottom: 15px;
+            padding: 25px;
+            margin-bottom: 25px;
             border-radius: 12px;
-            box-shadow: 0 2px 8px #ddd;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.06);
         }
 
-        a {
-            color: #7048b8;
+        h2 {
+            color: #60439b;
+            margin-bottom: 15px;
+        }
+
+        .file {
+            display: block;
+            padding: 13px 15px;
+            margin: 10px 0;
+            background: #f5f1fc;
+            border-radius: 8px;
+            color: #60439b;
             text-decoration: none;
+            transition: 0.2s;
         }
 
-        a:hover {
-            text-decoration: underline;
+        .file:hover {
+            background: #e9dffc;
+            transform: translateX(5px);
         }
 
         footer {
-            text-align: center;
-            padding: 20px;
-            background: #6546a5;
+            background: #60439b;
             color: white;
+            text-align: center;
+            padding: 22px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 27px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px 8px;
+            }
         }
     </style>
 </head>
+
 <body>
 
 <header>
     <h1>Dea Almira Indiastuti</h1>
-    <p>Portofolio Pribadi</p>
     <p>Mahasiswa Sistem Informasi</p>
+    <p>Universitas Teknologi Digital Indonesia</p>
 </header>
+
+<nav>
+    <a href="#beranda">Beranda</a>
+    <a href="#tentang">Tentang</a>
+    <a href="#dokumentasi">Dokumentasi</a>
+    <a href="#laporan">Laporan</a>
+    <a href="#sertifikat">Sertifikat</a>
+</nav>
 
 <div class="container">
 
-    <div class="card">
+    <section class="card" id="beranda">
+        <h2>Selamat Datang</h2>
+        <p>
+            Selamat datang di website portofolio pribadi.
+            Website ini berisi dokumentasi kegiatan,
+            hasil tugas, laporan proyek, serta sertifikat
+            selama menempuh pendidikan di bidang Sistem Informasi.
+        </p>
+    </section>
+
+    <section class="card" id="tentang">
         <h2>Tentang Saya</h2>
         <p>
-            Selamat datang di website portofolio saya.
-            Website ini berisi dokumentasi tugas, proyek,
-            laporan akademik, dan sertifikat selama
-            menempuh pendidikan.
+            Nama: Dea Almira Indiastuti
         </p>
-    </div>
+        <p>
+            Program Studi: Sistem Informasi
+        </p>
+        <p>
+            Universitas: Universitas Teknologi Digital Indonesia
+        </p>
+        <p>
+            Portofolio ini dibuat sebagai tempat untuk
+            menampilkan hasil pembelajaran dan dokumentasi
+            kegiatan akademik.
+        </p>
+    </section>
 
-    <div class="card">
-        <h2>Dokumentasi Portofolio</h2>
-        <p><a href="01_Dea%20Almira%20Indiastuti.png">
-        Lihat Dokumentasi 1</a></p>
+    <section class="card" id="dokumentasi">
+        <h2>Dokumentasi</h2>
 
-        <p><a href="02_Dea%20Almira%20Indiastuti.png">
-        Lihat Dokumentasi 2</a></p>
-    </div>
+        <a class="file" href="01_Dea%20Almira%20Indiastuti.png" target="_blank">
+            📷 Dokumentasi 1
+        </a>
 
-    <div class="card">
+        <a class="file" href="02_Dea%20Almira%20Indiastuti.png" target="_blank">
+            📷 Dokumentasi 2
+        </a>
+    </section>
+
+    <section class="card" id="laporan">
         <h2>Laporan dan Proyek</h2>
-        <p><a href="LAPORAN%20PBL%20DATA%20MINING_SMT%204.pdf">
-        Laporan PBL Data Mining</a></p>
 
-        <p><a href="LAPORAN%20PBL%20SMBD_SMT%203.pdf">
-        Laporan PBL SMBD</a></p>
-    </div>
+        <a class="file" href="73_Analisis%20Faktor-Faktor%20yang%20Mempengaruhi%20Status%20Gizi.pdf" target="_blank">
+            📄 Analisis Faktor-Faktor yang Mempengaruhi Status Gizi
+        </a>
 
-    <div class="card">
+        <a class="file" href="LAPORAN%20AKHIR%20PBL_PRAKTIKUM%20PEMROGRAMAN%20BACK-END.pdf" target="_blank">
+            📄 Laporan Akhir PBL Praktikum Pemrograman Back-End
+        </a>
+
+        <a class="file" href="LAPORAN%20AKHIR%20PROJECT-BASED%20LEARNING%20(PBL)%20KELOMPOK.pdf" target="_blank">
+            📄 Laporan Akhir Project-Based Learning (PBL) Kelompok
+        </a>
+
+        <a class="file" href="LAPORAN%20PBL%20DATA%20MINING_SMT%204.pdf" target="_blank">
+            📄 Laporan PBL Data Mining Semester 4
+        </a>
+
+        <a class="file" href="LAPORAN%20PBL%20SMBD_SMT%203.pdf" target="_blank">
+            📄 Laporan PBL SMBD Semester 3
+        </a>
+    </section>
+
+    <section class="card" id="sertifikat">
         <h2>Sertifikat</h2>
-        <p><a href="SERTIFIKAT%20PESONA.pdf">
-        Lihat Sertifikat PESONA</a></p>
-    </div>
+
+        <a class="file" href="SERTIFIKAT%20PESONA.pdf" target="_blank">
+            🏆 Sertifikat PESONA
+        </a>
+    </section>
 
 </div>
 
 <footer>
-    &copy; 2026 Dea Almira Indiastuti
+    <p>&copy; 2026 Dea Almira Indiastuti</p>
+    <p>Portofolio Pribadi</p>
 </footer>
 
 </body>
