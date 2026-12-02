@@ -568,7 +568,7 @@ section {
     font-weight: 800;
 }
 
-/* CONTACT - DESAIN FRAME UNGU FULL */
+/* CONTACT - DESAIN FRAME UNGU FULL (SESUAI GAMBAR) */
 .contact {
     background: #f7f3fd;
     padding: 85px 0;
@@ -577,64 +577,73 @@ section {
 
 .contact-frame {
     background: linear-gradient(135deg, #7955c8, #5a3a9e);
-    border-radius: 16px;
-    padding: 45px 50px;
+    border-radius: 20px;
+    padding: 50px;
     color: #ffffff;
     max-width: 800px;
     margin: auto;
     text-align: left;
-    box-shadow: 0 15px 35px rgba(121, 85, 200, 0.25);
+    box-shadow: 0 15px 40px rgba(121, 85, 200, 0.25);
 }
 
 .contact-eyebrow {
     color: #e0d4f5;
-    font-size: 11px;
+    font-size: 12px;
     font-weight: 800;
     letter-spacing: 2px;
     text-transform: uppercase;
     display: block;
-    margin-bottom: 12px;
+    margin-bottom: 15px;
 }
 
 .contact-frame h2 {
     font-family: 'Plus Jakarta Sans', sans-serif;
-    font-size: 32px;
-    margin-bottom: 18px;
+    font-size: 36px;
+    margin-bottom: 20px;
     color: #ffffff;
 }
 
 .contact-frame p {
     color: #f0eaff;
-    font-size: 15px;
+    font-size: 16px;
     line-height: 1.7;
-    margin-bottom: 30px;
-    max-width: 650px;
+    margin-bottom: 35px;
+    max-width: 680px;
 }
 
 .contact-list {
     display: flex;
     flex-direction: column;
-    gap: 12px;
-    font-size: 15px;
-    color: #ffffff;
+    gap: 15px;
 }
 
-.contact-list strong {
-    font-weight: 700;
-    display: inline-block;
-    min-width: 85px;
-}
-
-.contact-list a {
-    color: #ffffff;
+.contact-item {
+    display: flex;
+    flex-direction: column;
+    padding: 18px 24px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 14px;
+    transition: all 0.3s ease;
     text-decoration: none;
-    transition: color 0.3s, opacity 0.3s;
-    word-break: break-all;
+    color: #ffffff;
 }
 
-.contact-list a:hover {
-    color: #e0d4f5;
-    text-decoration: underline;
+.contact-item:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateX(5px);
+}
+
+.contact-label {
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.contact-value {
+    font-size: 15px;
+    color: #f0eaff;
+    word-break: break-all;
 }
 
 /* FOOTER */
@@ -749,12 +758,15 @@ footer p {
         padding: 35px 25px;
     }
     .contact-frame h2 {
-        font-size: 26px;
+        font-size: 28px;
     }
     .contact-frame p {
         font-size: 14px;
     }
-    .contact-list {
+    .contact-item {
+        padding: 15px 20px;
+    }
+    .contact-label, .contact-value {
         font-size: 14px;
     }
 }
@@ -1124,7 +1136,7 @@ footer p {
             </div>
         </a>
 
-        <!-- Sertifikat 07 sudah diubah ke format gambar -->
+        <!-- Sertifikat 07 format gambar -->
         <a class="certificate-card" href="SERTIFIKAT%20PESONA.jpg" target="_blank" rel="noopener">
             <div class="certificate-thumb">
                 <img src="SERTIFIKAT%20PESONA.jpg" alt="Sertifikat PESONA">
@@ -1140,23 +1152,31 @@ footer p {
 </div>
 </section>
 
-<!-- KONTAK (Desain Frame Ungu dengan Teks Asli Anda) -->
+<!-- KONTAK (Desain Frame Ungu Sesuai Gambar) -->
 <section class="contact" id="kontak">
 <div class="container">
     <div class="contact-frame">
         <span class="contact-eyebrow">GET IN TOUCH</span>
         <h2>Hubungi Saya</h2>
         <p>
-            Terima kasih telah melihat portofolio saya.
-            Semoga perjalanan akademik yang terdokumentasi
-            ini berguna, dan saya selalu terbuka
-            untuk diskusi serta belajar bersama.
+            Terima kasih telah melihat portofolio saya. Semoga perjalanan akademik yang terdokumentasi ini berguna, dan saya selalu terbuka untuk diskusi serta belajar bersama.
         </p>
 
         <div class="contact-list">
-            <div><strong>WhatsApp:</strong> <a href="https://wa.me/6285741942981" target="_blank" rel="noopener">0857-4194-2981</a></div>
-            <div><strong>Email:</strong> <a href="mailto:dea.almira24@students.utdi.ac.id">dea.almira24@students.utdi.ac.id</a></div>
-            <div><strong>GitHub:</strong> <a href="https://github.com/deaalmira" target="_blank" rel="noopener">https://github.com/deaalmira</a></div>
+            <a href="https://wa.me/6285741942981" target="_blank" rel="noopener" class="contact-item">
+                <span class="contact-label">WhatsApp</span>
+                <span class="contact-value">0857-4194-2981</span>
+            </a>
+
+            <a href="mailto:dea.almira24@students.utdi.ac.id" class="contact-item">
+                <span class="contact-label">Email</span>
+                <span class="contact-value">dea.almira24@students.utdi.ac.id</span>
+            </a>
+
+            <a href="https://github.com/deaalmira" target="_blank" rel="noopener" class="contact-item">
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value">https://github.com/deaalmira</span>
+            </a>
         </div>
     </div>
 </div>
