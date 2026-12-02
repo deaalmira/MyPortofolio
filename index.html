@@ -250,32 +250,35 @@ section {
 }
 
 .info-card {
-    background: var(--light);
-    padding: 27px;
-    border-radius: 15px;
-    border: 1px solid var(--border);
+     background: var(--light);
+     padding: 27px;
+     border-radius: 15px;
+     border: 1px solid var(--border);
+     min-width: 0;
 }
 
 .info-row {
-    display: flex;
-    justify-content: space-between;
-    gap: 15px;
-    padding: 12px 0;
-    border-bottom: 1px solid #e9e3f1;
-    font-size: 13px;
+     display: grid;
+     grid-template-columns: minmax(105px, 0.8fr) minmax(0, 1.5fr);
+     align-items: start;
+     gap: 12px 20px;
+     padding: 14px 0;
+     border-bottom: 1px solid #e9e3f1;
+     font-size: 14px;
 }
 
 .info-row:last-child {
-    border: none;
+     border: none;
 }
 
 .info-row span:first-child {
-    color: var(--muted);
+     color: var(--muted);
 }
 
 .info-row span:last-child {
-    font-weight: 700;
-    text-align: right;
+     font-weight: 700;
+     text-align: right;
+     overflow-wrap: anywhere;
 }
 
 /* EDUCATION */
@@ -563,7 +566,19 @@ footer p {
         grid-template-columns: 1fr;
     }
 
-    .skills-grid {
+    
+     .info-card {
+         width: 100%;
+         padding: 22px;
+    }
+
+     .info-row {
+         grid-template-columns: minmax(95px, 0.75fr) minmax(0, 1.25fr);
+         gap: 10px 14px;
+         font-size: 13px;
+    }
+
+     .skills-grid {
         grid-template-columns: repeat(2,1fr);
     }
 
@@ -578,6 +593,19 @@ footer p {
 }
 
 @media(max-width: 420px) {
+     .info-card {
+         padding: 18px;
+    }
+
+     .info-row {
+         grid-template-columns: 1fr;
+         gap: 3px;
+    }
+
+     .info-row span:last-child {
+         text-align: left;
+    }
+
     .skills-grid {
         grid-template-columns: 1fr;
     }
@@ -665,13 +693,14 @@ footer p {
             <div class="info-row">
                 <span>Nama</span>
                 <span>Dea Almira Indiastuti</span>
+            </div>
             <div class="info-row">
                 <span>Program Studi</span>
                 <span>Sistem Informasi</span>
             </div>
             <div class="info-row">
                 <span>Pendidikan</span>
-                <span>Universitas Teknologi Digital Indonesi</span>
+                <span>Universitas Teknologi Digital Indonesia</span>
             </div>
         </div>
     </div>
@@ -808,6 +837,15 @@ footer p {
             <p>Dokumentasi laporan Project-Based Learning mata kuliah Data Mining semester 4.</p>
             <a class="project-link" target="_blank"
             href="LAPORAN%20PBL%20DATA%20MINING_SMT%204.pdf">
+            Lihat Laporan ↗</a>
+        </div>
+
+        <div class="project-card">
+            <span class="project-type">Sistem Informasi</span>
+            <h3>Sistem Informasi Inventaris Barang Laboratorium</h3>
+            <p>Dokumentasi laporan proyek Sistem Informasi Inventaris Barang Laboratorium.</p>
+            <a class="project-link" target="_blank" rel="noopener noreferrer"
+            href="62_SISTEM%20INFORMASI%20INVENTARIS%20BARANG%20LABORATORIUM.pdf">
             Lihat Laporan ↗</a>
         </div>
 
