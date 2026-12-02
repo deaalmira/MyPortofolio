@@ -1165,4 +1165,70 @@ footer p {
 </section>
 
 <!-- KONTAK -->
-<section class="
+<section class="contact" id="kontak">
+<div class="container contact-box">
+    <div class="section-title">
+        <small>GET IN TOUCH</small>
+        <h2>Terima Kasih Telah Berkunjung</h2>
+    </div>
+
+    <p>
+        Semoga perjalanan akademik yang terdokumentasi ini berguna,
+        dan saya selalu terbuka untuk diskusi serta belajar bersama.
+    </p>
+
+    <a href="mailto:dea.almira24@students.utdi.ac.id"
+       class="btn btn-primary">
+       Hubungi Saya ↗
+    </a>
+
+    <!-- DETAIL KONTAK -->
+    <div class="contact-details">
+        <a class="contact-item" href="https://wa.me/6285741942981" target="_blank" rel="noopener">
+            <span class="contact-icon">📱</span>
+            <span>
+                <span class="contact-label">WhatsApp</span>
+                <span class="contact-value">0857-4194-2981</span>
+            </span>
+        </a>
+
+        <a class="contact-item" href="mailto:dea.almira24@students.utdi.ac.id">
+            <span class="contact-icon">✉️</span>
+            <span>
+                <span class="contact-label">Email</span>
+                <span class="contact-value">dea.almira24@students.utdi.ac.id</span>
+            </span>
+        </a>
+
+        <a class="contact-item" href="https://github.com/deaalmira" target="_blank" rel="noopener">
+            <span class="contact-icon">🐙</span>
+            <span>
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value">github.com/deaalmira</span>
+            </span>
+        </a>
+    </div>
+</div>
+</section>
+
+<footer>
+<div class="container">
+    <p>© 2026 Dea Almira Indiastuti. All Rights Reserved.</p>
+    <p>Personal Portfolio | Sistem Informasi - UTDI</p>
+</div>
+</footer>
+
+<script>
+function toggleMenu() {
+    document.getElementById("navLinks").classList.toggle("show");
+}
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+    link.addEventListener("click", () => {
+        document.getElementById("navLinks").classList.remove("show");
+    });
+});
+</script>
+
+</body>
+</html>
