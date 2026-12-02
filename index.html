@@ -1,212 +1,929 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portofolio Dea Almira Indiastuti</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portofolio Dea Almira Indiastuti, mahasiswa Sistem Informasi Universitas Teknologi Digital Indonesia.">
+<meta name="author" content="Dea Almira Indiastuti">
+<meta name="robots" content="index, follow">
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+<title>Dea Almira Indiastuti | Personal Portfolio</title>
 
-        body {
-            font-family: Arial, sans-serif;
-            background: #f7f5fc;
-            color: #333;
-            line-height: 1.6;
-        }
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-        header {
-            background: linear-gradient(135deg, #60439b, #9473ce);
-            color: white;
-            text-align: center;
-            padding: 65px 20px;
-        }
+<style>
+:root {
+    --purple: #7955c8;
+    --dark: #241c35;
+    --muted: #777184;
+    --light: #f8f6fc;
+    --white: #ffffff;
+    --border: #eee9f5;
+}
 
-        header h1 {
-            font-size: 36px;
-            margin-bottom: 10px;
-        }
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
 
-        header p {
-            font-size: 17px;
-        }
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--white);
+    color: var(--dark);
+    line-height: 1.7;
+}
 
-        nav {
-            background: white;
-            padding: 15px;
-            text-align: center;
-            box-shadow: 0 2px 8px #ddd;
-            position: sticky;
-            top: 0;
-        }
+a {
+    text-decoration: none;
+    color: inherit;
+}
 
-        nav a {
-            color: #60439b;
-            text-decoration: none;
-            margin: 0 15px;
-            font-weight: bold;
-        }
+.container {
+    width: 88%;
+    max-width: 1120px;
+    margin: auto;
+}
 
-        nav a:hover {
-            color: #a17cdd;
-        }
+/* NAVBAR */
 
-        .container {
-            max-width: 1000px;
-            margin: 35px auto;
-            padding: 0 20px;
-        }
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(255,255,255,.94);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid var(--border);
+}
 
-        .card {
-            background: white;
-            padding: 25px;
-            margin-bottom: 25px;
-            border-radius: 12px;
-            box-shadow: 0 3px 12px rgba(0,0,0,0.06);
-        }
+.nav-content {
+    height: 75px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
 
-        h2 {
-            color: #60439b;
-            margin-bottom: 15px;
-        }
+.logo {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 21px;
+    font-weight: 800;
+    color: var(--purple);
+}
 
-        .file {
-            display: block;
-            padding: 13px 15px;
-            margin: 10px 0;
-            background: #f5f1fc;
-            border-radius: 8px;
-            color: #60439b;
-            text-decoration: none;
-            transition: 0.2s;
-        }
+.nav-links {
+    display: flex;
+    gap: 28px;
+    list-style: none;
+}
 
-        .file:hover {
-            background: #e9dffc;
-            transform: translateX(5px);
-        }
+.nav-links a {
+    font-size: 13px;
+    font-weight: 600;
+    color: #625b70;
+    transition: .3s;
+}
 
-        footer {
-            background: #60439b;
-            color: white;
-            text-align: center;
-            padding: 22px;
-            margin-top: 40px;
-        }
+.nav-links a:hover {
+    color: var(--purple);
+}
 
-        @media (max-width: 600px) {
-            header h1 {
-                font-size: 27px;
-            }
+.menu-btn {
+    display: none;
+    border: none;
+    background: none;
+    color: var(--purple);
+    font-size: 25px;
+    cursor: pointer;
+}
 
-            nav a {
-                display: inline-block;
-                margin: 5px 8px;
-            }
-        }
-    </style>
+/* HERO */
+
+.hero {
+    background:
+      radial-gradient(circle at 85% 20%, #e9defd 0, transparent 30%),
+      linear-gradient(135deg, #faf8ff, #f1ebfc);
+    padding: 105px 0;
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.tag {
+    display: inline-block;
+    color: var(--purple);
+    background: #eee6fc;
+    padding: 8px 16px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 23px;
+}
+
+.hero h1 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: clamp(34px, 5vw, 55px);
+    line-height: 1.2;
+    margin-bottom: 20px;
+    letter-spacing: -1.5px;
+}
+
+.hero h1 span {
+    color: var(--purple);
+}
+
+.hero p {
+    color: var(--muted);
+    max-width: 540px;
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+.buttons {
+    display: flex;
+    gap: 13px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 22px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.btn-primary {
+    background: var(--purple);
+    color: white;
+    box-shadow: 0 7px 20px #7955c833;
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    background: #6540b2;
+}
+
+.btn-outline {
+    border: 1px solid #d8c9ef;
+    color: var(--purple);
+    background: white;
+}
+
+.btn-outline:hover {
+    background: #f1ebfc;
+}
+
+.hero-art {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-circle {
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #a98ce7, #7049bb);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 80px;
+    font-weight: 800;
+    box-shadow: 0 25px 55px #7955c844;
+    border: 12px solid #ffffff99;
+}
+
+/* GENERAL SECTION */
+
+section {
+    padding: 85px 0;
+    scroll-margin-top: 75px;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title small {
+    color: var(--purple);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 800;
+    font-size: 11px;
+}
+
+.section-title h2 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 30px;
+    margin-top: 8px;
+}
+
+.section-title p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+/* ABOUT */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: center;
+}
+
+.about-text p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+.info-card {
+    background: var(--light);
+    padding: 27px;
+    border-radius: 15px;
+    border: 1px solid var(--border);
+}
+
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 12px 0;
+    border-bottom: 1px solid #e9e3f1;
+    font-size: 13px;
+}
+
+.info-row:last-child {
+    border: none;
+}
+
+.info-row span:first-child {
+    color: var(--muted);
+}
+
+.info-row span:last-child {
+    font-weight: 700;
+    text-align: right;
+}
+
+/* EDUCATION */
+
+.education {
+    background: var(--light);
+}
+
+.timeline {
+    max-width: 700px;
+    margin: auto;
+}
+
+.timeline-item {
+    border-left: 2px solid #d8c7f5;
+    padding: 0 0 30px 28px;
+    position: relative;
+}
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -7px;
+    top: 7px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--purple);
+}
+
+.timeline-item h3 {
+    font-size: 16px;
+}
+
+.timeline-item p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.year {
+    color: var(--purple);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* SKILLS */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 18px;
+}
+
+.skill-card {
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    padding: 25px;
+    background: white;
+    transition: .3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px #30204b10;
+    border-color: #d8c7f5;
+}
+
+.skill-icon {
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.skill-card h3 {
+    font-size: 15px;
+    margin-bottom: 7px;
+}
+
+.skill-card p {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* PROJECTS */
+
+.projects {
+    background: var(--light);
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+}
+
+.project-card {
+    background: white;
+    padding: 25px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    transition: .3s;
+}
+
+.project-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px #30204b10;
+}
+
+.project-type {
+    color: var(--purple);
+    font-size: 11px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.project-card h3 {
+    font-size: 17px;
+    margin: 10px 0;
+}
+
+.project-card p {
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 18px;
+}
+
+.project-link {
+    color: var(--purple);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* DOCUMENTATION */
+
+.document-list {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 15px;
+}
+
+.document {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 19px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    transition: .3s;
+}
+
+.document:hover {
+    border-color: var(--purple);
+    background: #faf8ff;
+}
+
+.doc-icon {
+    width: 43px;
+    height: 43px;
+    background: #f0e9fc;
+    border-radius: 10px;
+    display: grid;
+    place-items: center;
+    font-size: 20px;
+    flex-shrink: 0;
+}
+
+.document h3 {
+    font-size: 13px;
+}
+
+.document p {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.certificate {
+    text-align: center;
+    background: linear-gradient(135deg,#f6f0ff,#fff);
+    padding: 40px 20px;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+}
+
+.certificate .award {
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+.certificate h3 {
+    margin-bottom: 10px;
+}
+
+.certificate p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+/* CONTACT */
+
+.contact {
+    background: #f7f3fd;
+    text-align: center;
+}
+
+.contact-box {
+    max-width: 650px;
+    margin: auto;
+}
+
+.contact-box p {
+    color: var(--muted);
+    font-size: 14px;
+    margin: 15px 0 25px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #241c35;
+    color: white;
+    padding: 27px 0;
+    text-align: center;
+}
+
+footer p {
+    font-size: 12px;
+    color: #c8bfd8;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 768px) {
+    .container {
+        width: 90%;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: white;
+        padding: 20px;
+        flex-direction: column;
+        gap: 18px;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .hero {
+        padding: 70px 0;
+    }
+
+    .hero-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 35px;
+    }
+
+    .hero p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .buttons {
+        justify-content: center;
+    }
+
+    .profile-circle {
+        width: 190px;
+        height: 190px;
+        font-size: 60px;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .project-grid,
+    .document-list {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 65px 0;
+    }
+}
+
+@media(max-width: 420px) {
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+}
+</style>
 </head>
 
 <body>
 
-<header>
-    <h1>Dea Almira Indiastuti</h1>
-    <p>Mahasiswa Sistem Informasi</p>
-    <p>Universitas Teknologi Digital Indonesia</p>
-</header>
-
 <nav>
-    <a href="#beranda">Beranda</a>
-    <a href="#tentang">Tentang</a>
-    <a href="#dokumentasi">Dokumentasi</a>
-    <a href="#laporan">Laporan</a>
-    <a href="#sertifikat">Sertifikat</a>
+<div class="container nav-content">
+    <a href="#beranda" class="logo">DEA.</a>
+
+    <button class="menu-btn" onclick="toggleMenu()" aria-label="Buka menu">☰</button>
+
+    <ul class="nav-links" id="navLinks">
+        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="#tentang">Tentang</a></li>
+        <li><a href="#pendidikan">Pendidikan</a></li>
+        <li><a href="#keahlian">Keahlian</a></li>
+        <li><a href="#proyek">Proyek</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+    </ul>
+</div>
 </nav>
 
-<div class="container">
-
-    <section class="card" id="beranda">
-        <h2>Selamat Datang</h2>
+<!-- BERANDA -->
+<header class="hero" id="beranda">
+<div class="container hero-content">
+    <div>
+        <span class="tag">WELCOME TO MY PORTFOLIO</span>
+        <h1>Halo, saya <span>Dea Almira Indiastuti.</span></h1>
         <p>
-            Selamat datang di website portofolio pribadi.
-            Website ini berisi dokumentasi kegiatan,
-            hasil tugas, laporan proyek, serta sertifikat
-            selama menempuh pendidikan di bidang Sistem Informasi.
+            Mahasiswa Sistem Informasi yang memiliki ketertarikan
+            pada teknologi, pengembangan sistem informasi,
+            dan dunia digital. Selamat datang di portofolio pribadi saya.
         </p>
-    </section>
 
-    <section class="card" id="tentang">
-        <h2>Tentang Saya</h2>
-        <p>
-            Nama: Dea Almira Indiastuti
-        </p>
-        <p>
-            Program Studi: Sistem Informasi
-        </p>
-        <p>
-            Universitas: Universitas Teknologi Digital Indonesia
-        </p>
-        <p>
-            Portofolio ini dibuat sebagai tempat untuk
-            menampilkan hasil pembelajaran dan dokumentasi
-            kegiatan akademik.
-        </p>
-    </section>
+        <div class="buttons">
+            <a href="#proyek" class="btn btn-primary">Lihat Portofolio ↗</a>
+            <a href="#tentang" class="btn btn-outline">Tentang Saya</a>
+        </div>
+    </div>
 
-    <section class="card" id="dokumentasi">
-        <h2>Dokumentasi</h2>
-
-        <a class="file" href="01_Dea%20Almira%20Indiastuti.png" target="_blank">
-            📷 Dokumentasi 1
-        </a>
-
-        <a class="file" href="02_Dea%20Almira%20Indiastuti.png" target="_blank">
-            📷 Dokumentasi 2
-        </a>
-    </section>
-
-    <section class="card" id="laporan">
-        <h2>Laporan dan Proyek</h2>
-
-        <a class="file" href="73_Analisis%20Faktor-Faktor%20yang%20Mempengaruhi%20Status%20Gizi.pdf" target="_blank">
-            📄 Analisis Faktor-Faktor yang Mempengaruhi Status Gizi
-        </a>
-
-        <a class="file" href="LAPORAN%20AKHIR%20PBL_PRAKTIKUM%20PEMROGRAMAN%20BACK-END.pdf" target="_blank">
-            📄 Laporan Akhir PBL Praktikum Pemrograman Back-End
-        </a>
-
-        <a class="file" href="LAPORAN%20AKHIR%20PROJECT-BASED%20LEARNING%20(PBL)%20KELOMPOK.pdf" target="_blank">
-            📄 Laporan Akhir Project-Based Learning (PBL) Kelompok
-        </a>
-
-        <a class="file" href="LAPORAN%20PBL%20DATA%20MINING_SMT%204.pdf" target="_blank">
-            📄 Laporan PBL Data Mining Semester 4
-        </a>
-
-        <a class="file" href="LAPORAN%20PBL%20SMBD_SMT%203.pdf" target="_blank">
-            📄 Laporan PBL SMBD Semester 3
-        </a>
-    </section>
-
-    <section class="card" id="sertifikat">
-        <h2>Sertifikat</h2>
-
-        <a class="file" href="SERTIFIKAT%20PESONA.pdf" target="_blank">
-            🏆 Sertifikat PESONA
-        </a>
-    </section>
-
+    <div class="hero-art">
+        <div class="profile-circle">DA</div>
+    </div>
 </div>
+</header>
+
+<!-- TENTANG -->
+<section id="tentang">
+<div class="container">
+    <div class="section-title">
+        <small>GET TO KNOW ME</small>
+        <h2>Tentang Saya</h2>
+        <p>Mengenal lebih dekat profil dan latar belakang saya.</p>
+    </div>
+
+    <div class="about-grid">
+        <div class="about-text">
+            <p>
+                Perkenalkan, saya Dea Almira Indiastuti,
+                mahasiswa Program Studi Sistem Informasi
+                di Universitas Teknologi Digital Indonesia.
+            </p>
+            <p>
+                Melalui kegiatan perkuliahan dan berbagai tugas
+                proyek, saya mempelajari proses analisis,
+                perancangan, pengembangan, dan pengelolaan
+                sistem informasi.
+            </p>
+            <p>
+                Website ini menjadi tempat untuk menampilkan
+                dokumentasi pembelajaran, hasil proyek,
+                laporan akademik, dan sertifikat.
+            </p>
+        </div>
+
+        <div class="info-card">
+            <div class="info-row">
+                <span>Nama</span>
+                <span>Dea Almira Indiastuti</span>
+            </div>
+            <div class="info-row">
+                <span>NIM</span>
+                <span>245610045</span>
+            </div>
+            <div class="info-row">
+                <span>Program Studi</span>
+                <span>Sistem Informasi</span>
+            </div>
+            <div class="info-row">
+                <span>Universitas</span>
+                <span>UTDI</span>
+            </div>
+            <div class="info-row">
+                <span>Bidang</span>
+                <span>Teknologi Informasi</span>
+            </div>
+        </div>
+    </div>
+</div>
+</section>
+
+<!-- PENDIDIKAN -->
+<section class="education" id="pendidikan">
+<div class="container">
+    <div class="section-title">
+        <small>MY JOURNEY</small>
+        <h2>Riwayat Pendidikan</h2>
+        <p>Perjalanan pendidikan yang telah ditempuh.</p>
+    </div>
+
+    <div class="timeline">
+        <div class="timeline-item">
+            <span class="year">2012 – 2018</span>
+            <h3>SDN I Sendangagung</h3>
+            <p>Sekolah Dasar</p>
+        </div>
+
+        <div class="timeline-item">
+            <span class="year">2018 – 2021</span>
+            <h3>SMP Negeri 2 Baturetno</h3>
+            <p>Sekolah Menengah Pertama</p>
+        </div>
+
+        <div class="timeline-item">
+            <span class="year">2021 – 2024</span>
+            <h3>SMK Negeri 1 Giritontro</h3>
+            <p>Sekolah Menengah Kejuruan</p>
+        </div>
+
+        <div class="timeline-item">
+            <span class="year">2024 – Sekarang</span>
+            <h3>Universitas Teknologi Digital Indonesia</h3>
+            <p>Program Studi Sistem Informasi</p>
+        </div>
+    </div>
+</div>
+</section>
+
+<!-- KEAHLIAN -->
+<section id="keahlian">
+<div class="container">
+    <div class="section-title">
+        <small>WHAT I LEARN</small>
+        <h2>Bidang Pembelajaran</h2>
+        <p>Beberapa bidang yang dipelajari selama perkuliahan.</p>
+    </div>
+
+    <div class="skills-grid">
+        <div class="skill-card">
+            <div class="skill-icon">💻</div>
+            <h3>Web Development</h3>
+            <p>Pembelajaran pengembangan website menggunakan HTML, CSS, PHP, dan JavaScript.</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">🗄️</div>
+            <h3>Database</h3>
+            <p>Pemahaman basis data, pengolahan data, dan penggunaan MySQL.</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">📊</div>
+            <h3>Data Analysis</h3>
+            <p>Pembelajaran analisis dan pengolahan data untuk menghasilkan informasi.</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">🧩</div>
+            <h3>System Analysis</h3>
+            <p>Pembelajaran analisis kebutuhan dan perancangan sistem informasi.</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">🎨</div>
+            <h3>UI/UX Design</h3>
+            <p>Pembelajaran perancangan antarmuka dan pengalaman pengguna.</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">🔍</div>
+            <h3>Software Testing</h3>
+            <p>Pembelajaran pengujian perangkat lunak dan analisis kualitas sistem.</p>
+        </div>
+    </div>
+</div>
+</section>
+
+<!-- PROYEK -->
+<section class="projects" id="proyek">
+<div class="container">
+    <div class="section-title">
+        <small>MY WORK</small>
+        <h2>Proyek dan Laporan</h2>
+        <p>Dokumentasi hasil pembelajaran dan proyek akademik.</p>
+    </div>
+
+    <div class="project-grid">
+
+        <div class="project-card">
+            <span class="project-type">Data Analysis</span>
+            <h3>Analisis Faktor-Faktor yang Mempengaruhi Status Gizi</h3>
+            <p>Dokumentasi laporan analisis faktor-faktor yang memengaruhi status gizi.</p>
+            <a class="project-link" target="_blank"
+            href="73_Analisis%20Faktor-Faktor%20yang%20Mempengaruhi%20Status%20Gizi.pdf">
+            Lihat Laporan ↗</a>
+        </div>
+
+        <div class="project-card">
+            <span class="project-type">Web Development</span>
+            <h3>Praktikum Pemrograman Back-End</h3>
+            <p>Laporan akhir kegiatan Project-Based Learning praktikum pemrograman Back-End.</p>
+            <a class="project-link" target="_blank"
+            href="LAPORAN%20AKHIR%20PBL_PRAKTIKUM%20PEMROGRAMAN%20BACK-END.pdf">
+            Lihat Laporan ↗</a>
+        </div>
+
+        <div class="project-card">
+            <span class="project-type">Academic Project</span>
+            <h3>Project-Based Learning Kelompok</h3>
+            <p>Dokumentasi laporan akhir proyek pembelajaran berbasis proyek secara berkelompok.</p>
+            <a class="project-link" target="_blank"
+            href="LAPORAN%20AKHIR%20PROJECT-BASED%20LEARNING%20(PBL)%20KELOMPOK.pdf">
+            Lihat Laporan ↗</a>
+        </div>
+
+        <div class="project-card">
+            <span class="project-type">Data Mining</span>
+            <h3>Praktikum Data Mining</h3>
+            <p>Dokumentasi laporan Project-Based Learning mata kuliah Data Mining semester 4.</p>
+            <a class="project-link" target="_blank"
+            href="LAPORAN%20PBL%20DATA%20MINING_SMT%204.pdf">
+            Lihat Laporan ↗</a>
+        </div>
+
+        <div class="project-card">
+            <span class="project-type">Database</span>
+            <h3>Sistem Manajemen Basis Data</h3>
+            <p>Dokumentasi laporan PBL Sistem Manajemen Basis Data semester 3.</p>
+            <a class="project-link" target="_blank"
+            href="LAPORAN%20PBL%20SMBD_SMT%203.pdf">
+            Lihat Laporan ↗</a>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- DOKUMENTASI -->
+<section id="dokumentasi">
+<div class="container">
+    <div class="section-title">
+        <small>MY DOCUMENTATION</small>
+        <h2>Dokumentasi Kegiatan</h2>
+        <p>Dokumentasi pendukung kegiatan dan hasil pembelajaran.</p>
+    </div>
+
+    <div class="document-list">
+        <a class="document" target="_blank"
+        href="01_Dea%20Almira%20Indiastuti.png">
+            <div class="doc-icon">🖼️</div>
+            <div>
+                <h3>Dokumentasi Kegiatan 01</h3>
+                <p>Lihat gambar dokumentasi ↗</p>
+            </div>
+        </a>
+
+        <a class="document" target="_blank"
+        href="02_Dea%20Almira%20Indiastuti.png">
+            <div class="doc-icon">🖼️</div>
+            <div>
+                <h3>Dokumentasi Kegiatan 02</h3>
+                <p>Lihat gambar dokumentasi ↗</p>
+            </div>
+        </a>
+    </div>
+</div>
+</section>
+
+<!-- SERTIFIKAT -->
+<section class="education" id="sertifikat">
+<div class="container">
+    <div class="section-title">
+        <small>ACHIEVEMENT</small>
+        <h2>Sertifikat</h2>
+        <p>Dokumentasi sertifikat kegiatan dan pencapaian.</p>
+    </div>
+
+    <div class="certificate">
+        <div class="award">🏆</div>
+        <h3>Sertifikat PESONA</h3>
+        <p>Dokumen sertifikat kegiatan yang telah diikuti.</p>
+        <a class="btn btn-primary" target="_blank"
+        href="SERTIFIKAT%20PESONA.pdf">
+        Lihat Sertifikat ↗</a>
+    </div>
+</div>
+</section>
+
+<!-- KONTAK -->
+<section class="contact" id="kontak">
+<div class="container contact-box">
+    <div class="section-title">
+        <small>GET IN TOUCH</small>
+        <h2>Terima Kasih Telah Berkunjung</h2>
+    </div>
+
+    <p>
+        Terima kasih telah mengunjungi portofolio saya.
+        Semoga dokumentasi dan hasil pembelajaran yang
+        ditampilkan dapat memberikan gambaran mengenai
+        perjalanan akademik saya.
+    </p>
+
+    <a href="mailto:dea.almira24@students.utdi.ac.id"
+       class="btn btn-primary">
+       Hubungi Saya ↗
+    </a>
+</div>
+</section>
 
 <footer>
-    <p>&copy; 2026 Dea Almira Indiastuti</p>
-    <p>Portofolio Pribadi</p>
+<div class="container">
+    <p>© 2026 Dea Almira Indiastuti. All Rights Reserved.</p>
+    <p>Personal Portfolio | Sistem Informasi - UTDI</p>
+</div>
 </footer>
+
+<script>
+function toggleMenu() {
+    document.getElementById("navLinks").classList.toggle("show");
+}
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+    link.addEventListener("click", () => {
+        document.getElementById("navLinks").classList.remove("show");
+    });
+});
+</script>
 
 </body>
 </html>
