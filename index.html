@@ -413,7 +413,6 @@ section {
 
 
 
-
 /* SERTIFIKAT & PELATIHAN - DESAIN KHAS DEA */
 .certificates-section {
     position: relative;
@@ -608,6 +607,70 @@ section {
     margin: 15px 0 25px;
 }
 
+/* KONTAK DETAIL - TAMBAHAN */
+.contact-details {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    margin-top: 30px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: 100%;
+    max-width: 460px;
+    padding: 14px 20px;
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+    text-align: left;
+}
+
+.contact-item:hover {
+    transform: translateY(-3px);
+    border-color: #cbb8eb;
+    box-shadow: 0 12px 26px rgba(63, 40, 94, .08);
+}
+
+.contact-icon {
+    flex: 0 0 auto;
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    background: #eee6fc;
+    color: var(--purple);
+    font-size: 20px;
+}
+
+.contact-label {
+    display: block;
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 2px;
+}
+
+.contact-value {
+    display: block;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--dark);
+    overflow-wrap: anywhere;
+}
+
+.contact-value:hover {
+    color: var(--purple);
+}
+
 /* FOOTER */
 
 footer {
@@ -755,6 +818,10 @@ footer p {
 
     .hero h1 {
         font-size: 34px;
+    }
+
+    .contact-item {
+        padding: 12px 15px;
     }
 }
 </style>
@@ -1098,45 +1165,4 @@ footer p {
 </section>
 
 <!-- KONTAK -->
-<section class="contact" id="kontak">
-<div class="container contact-box">
-    <div class="section-title">
-        <small>GET IN TOUCH</small>
-        <h2>Terima Kasih Telah Berkunjung</h2>
-    </div>
-
-    <p>
-        Terima kasih telah mengunjungi portofolio saya.
-        Semoga dokumentasi dan hasil pembelajaran yang
-        ditampilkan dapat memberikan gambaran mengenai
-        perjalanan akademik saya.
-    </p>
-
-    <a href="mailto:dea.almira24@students.utdi.ac.id"
-       class="btn btn-primary">
-       Hubungi Saya ↗
-    </a>
-</div>
-</section>
-
-<footer>
-<div class="container">
-    <p>© 2026 Dea Almira Indiastuti. All Rights Reserved.</p>
-    <p>Personal Portfolio | Sistem Informasi - UTDI</p>
-</div>
-</footer>
-
-<script>
-function toggleMenu() {
-    document.getElementById("navLinks").classList.toggle("show");
-}
-
-document.querySelectorAll(".nav-links a").forEach(link => {
-    link.addEventListener("click", () => {
-        document.getElementById("navLinks").classList.remove("show");
-    });
-});
-</script>
-
-</body>
-</html>
+<section class="
