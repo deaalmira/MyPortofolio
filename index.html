@@ -362,23 +362,54 @@ section {
 
 .project-grid {
     display: grid;
-    grid-template-columns: repeat(2,1fr);
-    gap: 20px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
 }
 
 .project-card {
     background: white;
-    padding: 25px;
+    padding: 0;
     border: 1px solid var(--border);
-    border-radius: 14px;
+    border-radius: 16px;
     transition: .3s;
     display: flex;
     flex-direction: column;
+    overflow: hidden;
 }
 
 .project-card:hover {
     transform: translateY(-4px);
     box-shadow: 0 12px 30px #30204b10;
+}
+
+/* Style khusus untuk card tanpa gambar agar ada padding */
+.project-card.no-image {
+    padding: 25px;
+}
+
+.project-images-wrapper {
+    display: flex;
+    gap: 5px;
+    height: 220px;
+    background: #f0f0f0;
+    padding: 10px;
+    border-bottom: 1px solid var(--border);
+}
+
+.project-images-wrapper img {
+    width: 50%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.project-content {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
 }
 
 .project-type {
@@ -390,59 +421,26 @@ section {
 }
 
 .project-card h3 {
-    font-size: 17px;
-    margin: 10px 0;
+    font-size: 18px;
+    margin: 8px 0;
+    color: var(--dark);
 }
 
 .project-card p {
     font-size: 13px;
     color: var(--muted);
-    margin-bottom: 18px;
-    flex: 1; /* Agar link selalu berada di bawah */
+    margin-bottom: 20px;
+    line-height: 1.6;
+    flex: 1; 
 }
 
 .project-link {
     color: var(--purple);
     font-size: 13px;
     font-weight: 700;
+    display: inline-block;
 }
 
-/* --- STYLE UNTUK PROJECT CARD DENGAN 2 GAMBAR DI ATAS --- */
-.project-card-dual-image {
-    grid-column: span 2;
-    padding: 0; /* Menghapus padding agar gambar full ke tepi */
-    overflow: hidden;
-}
-
-.project-images-wrapper {
-    display: flex;
-    gap: 0; /* Gambar berdempetan */
-    height: 250px; /* Tinggi area gambar */
-    background: #e9ecef;
-    border-bottom: 1px solid var(--border);
-}
-
-.project-images-wrapper img {
-    width: 50%; /* Masing-masing gambar mengambil setengah lebar */
-    height: 100%;
-    object-fit: cover;
-    object-position: top;
-    display: block;
-}
-
-/* Agar ada batas tipis di tengah antara 2 gambar */
-.project-images-wrapper img:first-child {
-    border-right: 2px solid white;
-}
-
-.project-card-dual-image .project-content {
-    padding: 25px;
-    display: flex;
-    flex-direction: column;
-    flex: 1;
-}
-
-/* Tombol group untuk multiple links */
 .project-links-group {
     display: flex;
     gap: 10px;
@@ -464,59 +462,6 @@ section {
 .project-link-outline:hover {
     background-color: var(--purple);
     color: white;
-}
-
-/* Responsif */
-@media(max-width: 768px) {
-    .container { width: 90%; }
-    .menu-btn { display: block; }
-    .nav-links {
-        display: none;
-        position: absolute;
-        top: 75px;
-        left: 0;
-        width: 100%;
-        background: white;
-        padding: 20px;
-        flex-direction: column;
-        gap: 18px;
-        border-bottom: 1px solid var(--border);
-    }
-    .nav-links.show { display: flex; }
-    .hero { padding: 70px 0; }
-    .hero-content { grid-template-columns: 1fr; text-align: center; gap: 35px; }
-    .hero p { margin-left: auto; margin-right: auto; }
-    .buttons { justify-content: center; }
-    .profile-circle { width: 190px; height: 190px; font-size: 60px; }
-    .about-grid { grid-template-columns: 1fr; }
-    .info-card { width: 100%; padding: 22px; }
-    .info-row { grid-template-columns: minmax(95px, 0.75fr) minmax(0, 1.25fr); gap: 10px 14px; font-size: 13px; }
-    .skills-grid { grid-template-columns: repeat(2,1fr); }
-    .project-grid { grid-template-columns: 1fr; }
-    .project-card-dual-image { grid-column: span 1; }
-    .project-images-wrapper { height: 200px; } /* Sedikit lebih pendek di HP */
-    .certificate-heading { align-items: start; }
-    .certificate-grid { grid-template-columns: 1fr; gap: 14px; }
-    .certificate-thumb { height: 150px; }
-    section { padding: 65px 0; }
-    .contact-frame { padding: 35px 25px; }
-    .contact-frame h2 { font-size: 28px; }
-    .contact-frame p { font-size: 14px; }
-    .contact-item { padding: 15px 20px; }
-    .contact-label, .contact-value { font-size: 14px; }
-}
-
-@media(max-width: 420px) {
-    .info-card { padding: 18px; }
-    .info-row { grid-template-columns: 1fr; gap: 3px; }
-    .info-row span:last-child { text-align: left; }
-    .skills-grid { grid-template-columns: 1fr; }
-    .certificate-heading { display: block; }
-    .certificate-count { display: inline-block; margin-top: 18px; }
-    .certificate-card { grid-template-columns: 1fr; gap: 12px; }
-    .certificate-thumb { height: 190px; }
-    .hero h1 { font-size: 34px; }
-    .project-images-wrapper { height: 150px; } /* Lebih pendek lagi di HP kecil */
 }
 
 /* SERTIFIKAT & PELATIHAN */
@@ -574,6 +519,58 @@ section {
 /* FOOTER */
 footer { background: #241c35; color: white; padding: 27px 0; text-align: center; }
 footer p { font-size: 12px; color: #c8bfd8; }
+
+/* RESPONSIVE */
+@media(max-width: 768px) {
+    .container { width: 90%; }
+    .menu-btn { display: block; }
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: white;
+        padding: 20px;
+        flex-direction: column;
+        gap: 18px;
+        border-bottom: 1px solid var(--border);
+    }
+    .nav-links.show { display: flex; }
+    .hero { padding: 70px 0; }
+    .hero-content { grid-template-columns: 1fr; text-align: center; gap: 35px; }
+    .hero p { margin-left: auto; margin-right: auto; }
+    .buttons { justify-content: center; }
+    .profile-circle { width: 190px; height: 190px; font-size: 60px; }
+    .about-grid { grid-template-columns: 1fr; }
+    .info-card { width: 100%; padding: 22px; }
+    .info-row { grid-template-columns: minmax(95px, 0.75fr) minmax(0, 1.25fr); gap: 10px 14px; font-size: 13px; }
+    .skills-grid { grid-template-columns: repeat(2,1fr); }
+    .project-grid { grid-template-columns: 1fr; }
+    .project-images-wrapper { height: 180px; }
+    .certificate-heading { align-items: start; }
+    .certificate-grid { grid-template-columns: 1fr; gap: 14px; }
+    .certificate-thumb { height: 150px; }
+    section { padding: 65px 0; }
+    .contact-frame { padding: 35px 25px; }
+    .contact-frame h2 { font-size: 28px; }
+    .contact-frame p { font-size: 14px; }
+    .contact-item { padding: 15px 20px; }
+    .contact-label, .contact-value { font-size: 14px; }
+}
+
+@media(max-width: 420px) {
+    .info-card { padding: 18px; }
+    .info-row { grid-template-columns: 1fr; gap: 3px; }
+    .info-row span:last-child { text-align: left; }
+    .skills-grid { grid-template-columns: 1fr; }
+    .certificate-heading { display: block; }
+    .certificate-count { display: inline-block; margin-top: 18px; }
+    .certificate-card { grid-template-columns: 1fr; gap: 12px; }
+    .certificate-thumb { height: 190px; }
+    .hero h1 { font-size: 34px; }
+    .project-images-wrapper { height: 140px; }
+}
 </style>
 </head>
 
@@ -683,8 +680,8 @@ footer p { font-size: 12px; color: #c8bfd8; }
 
     <div class="project-grid">
 
-        <!-- Card 1: Analisis Faktor Gizi + Data Mining -->
-        <div class="project-card">
+        <!-- Card 1: Analisis Faktor Gizi + Data Mining (Tanpa Gambar) -->
+        <div class="project-card no-image">
             <span class="project-type">Data Analysis</span>
             <h3>Analisis Faktor-Faktor yang Mempengaruhi Status Gizi</h3>
             <p>Dokumentasi laporan analisis faktor-faktor yang memengaruhi status gizi.</p>
@@ -694,8 +691,8 @@ footer p { font-size: 12px; color: #c8bfd8; }
             </div>
         </div>
 
-        <!-- Card 2: Sistem Informasi Inventaris + Pemrograman Back-End -->
-        <div class="project-card">
+        <!-- Card 2: Sistem Informasi Inventaris + Pemrograman Back-End (Tanpa Gambar) -->
+        <div class="project-card no-image">
             <span class="project-type">Sistem Informasi</span>
             <h3>Sistem Informasi Inventaris Barang Laboratorium</h3>
             <p>Dokumentasi laporan proyek Sistem Informasi Inventaris Barang Laboratorium.</p>
@@ -705,8 +702,8 @@ footer p { font-size: 12px; color: #c8bfd8; }
             </div>
         </div>
 
-        <!-- Card 3: E-Commerce (2 Gambar di Atas) -->
-        <div class="project-card project-card-dual-image">
+        <!-- Card 3: E-Commerce -->
+        <div class="project-card">
             <div class="project-images-wrapper">
                 <img src="Pemrograman%20Web%20Back-End%20E-Commerce(1).png" alt="E-Commerce Gambar 1">
                 <img src="Pemrograman%20Web%20Back-End%20E-Commerce(2).png" alt="E-Commerce Gambar 2">
@@ -719,8 +716,8 @@ footer p { font-size: 12px; color: #c8bfd8; }
             </div>
         </div>
 
-        <!-- Card 4: Sistem Akademik (2 Gambar di Atas) -->
-        <div class="project-card project-card-dual-image">
+        <!-- Card 4: Sistem Akademik -->
+        <div class="project-card">
             <div class="project-images-wrapper">
                 <img src="Aplikasi%20Sistem%20Akademik%20Sederhana(1).png" alt="Sistem Akademik Gambar 1">
                 <img src="Aplikasi%20Sistem%20Akademik%20Sederhana(2).png" alt="Sistem Akademik Gambar 2">
@@ -733,8 +730,8 @@ footer p { font-size: 12px; color: #c8bfd8; }
             </div>
         </div>
 
-        <!-- Card 5: Profil Program Studi (2 Gambar di Atas) -->
-        <div class="project-card project-card-dual-image">
+        <!-- Card 5: Profil Program Studi -->
+        <div class="project-card">
             <div class="project-images-wrapper">
                 <img src="Profil%20Program%20Studi%20Sistem%20Informasi(1).png" alt="Profil Prodi Gambar 1">
                 <img src="Profil%20Program%20Studi%20Sistem%20Informasi(2).png" alt="Profil Prodi Gambar 2">
@@ -747,9 +744,10 @@ footer p { font-size: 12px; color: #c8bfd8; }
             </div>
         </div>
 
-        <!-- Card 6: Beauty Salon (2 Gambar di Atas) -->
-        <div class="project-card project-card-dual-image">
+        <!-- Card 6: UI/UX BeautySalon -->
+        <div class="project-card">
             <div class="project-images-wrapper">
+                <!-- Pastikan nama file di bawah ini sama persis dengan yang ada di folder Anda -->
                 <img src="UI%20UX%20System%20Booking%20Salon(1).png" alt="Beauty Salon Gambar 1">
                 <img src="UI%20UX%20System%20Booking%20Salon(2).png" alt="Beauty Salon Gambar 2">
             </div>
