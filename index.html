@@ -6,823 +6,184 @@
 <meta name="description" content="Portofolio Dea Almira Indiastuti, mahasiswa Sistem Informasi Universitas Teknologi Digital Indonesia.">
 <meta name="author" content="Dea Almira Indiastuti">
 <meta name="robots" content="index, follow">
-
 <title>Dea Almira Indiastuti | Personal Portfolio</title>
-
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
 <style>
-:root {
-    --purple: #7955c8;
-    --dark: #241c35;
-    --muted: #777184;
-    --light: #f8f6fc;
-    --white: #ffffff;
-    --border: #eee9f5;
-}
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
-}
-
-body {
-    font-family: 'DM Sans', sans-serif;
-    background: var(--white);
-    color: var(--dark);
-    line-height: 1.7;
-}
-
-a {
-    text-decoration: none;
-    color: inherit;
-}
-
-.container {
-    width: 88%;
-    max-width: 1120px;
-    margin: auto;
-}
-
-/* NAVBAR */
-nav {
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    background: rgba(255,255,255,.94);
-    backdrop-filter: blur(15px);
-    border-bottom: 1px solid var(--border);
-}
-
-.nav-content {
-    height: 75px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.logo {
-    font-family: 'Plus Jakarta Sans', sans-serif;
-    font-size: 21px;
-    font-weight: 800;
-    color: var(--purple);
-}
-
-.nav-links {
-    display: flex;
-    gap: 28px;
-    list-style: none;
-}
-
-.nav-links a {
-    font-size: 13px;
-    font-weight: 600;
-    color: #625b70;
-    transition: .3s;
-}
-
-.nav-links a:hover {
-    color: var(--purple);
-}
-
-.menu-btn {
-    display: none;
-    border: none;
-    background: none;
-    color: var(--purple);
-    font-size: 25px;
-    cursor: pointer;
-}
-
-/* HERO */
-.hero {
-    background:
-      radial-gradient(circle at 85% 20%, #e9defd 0, transparent 30%),
-      linear-gradient(135deg, #faf8ff, #f1ebfc);
-    padding: 105px 0;
-}
-
-.hero-content {
-    display: grid;
-    grid-template-columns: 1.5fr 1fr;
-    align-items: center;
-    gap: 60px;
-}
-
-.tag {
-    display: inline-block;
-    color: var(--purple);
-    background: #eee6fc;
-    padding: 8px 16px;
-    border-radius: 30px;
-    font-size: 12px;
-    font-weight: 700;
-    margin-bottom: 23px;
-}
-
-.hero h1 {
-    font-family: 'Plus Jakarta Sans', sans-serif;
-    font-size: clamp(34px, 5vw, 55px);
-    line-height: 1.2;
-    margin-bottom: 20px;
-    letter-spacing: -1.5px;
-}
-
-.hero h1 span {
-    color: var(--purple);
-}
-
-.hero p {
-    color: var(--muted);
-    max-width: 540px;
-    font-size: 15px;
-    margin-bottom: 30px;
-}
-
-.buttons {
-    display: flex;
-    gap: 13px;
-    flex-wrap: wrap;
-}
-
-.btn {
-    display: inline-block;
-    padding: 12px 22px;
-    border-radius: 9px;
-    font-size: 13px;
-    font-weight: 700;
-    transition: .3s;
-}
-
-.btn-primary {
-    background: var(--purple);
-    color: white;
-    box-shadow: 0 7px 20px #7955c833;
-}
-
-.btn-primary:hover {
-    transform: translateY(-3px);
-    background: #6540b2;
-}
-
-.btn-outline {
-    border: 1px solid #d8c9ef;
-    color: var(--purple);
-    background: white;
-}
-
-.btn-outline:hover {
-    background: #f1ebfc;
-}
-
-.hero-art {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-.profile-circle {
-    width: 260px;
-    height: 260px;
-    border-radius: 50%;
-    background: linear-gradient(135deg, #a98ce7, #7049bb);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    color: white;
-    font-family: 'Plus Jakarta Sans', sans-serif;
-    font-size: 80px;
-    font-weight: 800;
-    box-shadow: 0 25px 55px #7955c844;
-    border: 12px solid #ffffff99;
-}
-
-/* GENERAL SECTION */
-section {
-    padding: 85px 0;
-    scroll-margin-top: 75px;
-}
-
-.section-title {
-    text-align: center;
-    margin-bottom: 45px;
-}
-
-.section-title small {
-    color: var(--purple);
-    text-transform: uppercase;
-    letter-spacing: 2px;
-    font-weight: 800;
-    font-size: 11px;
-}
-
-.section-title h2 {
-    font-family: 'Plus Jakarta Sans', sans-serif;
-    font-size: 30px;
-    margin-top: 8px;
-}
-
-.section-title p {
-    color: var(--muted);
-    font-size: 14px;
-    margin-top: 8px;
-}
-
-/* ABOUT */
-.about-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 35px;
-    align-items: center;
-}
-
-.about-text p {
-    color: var(--muted);
-    font-size: 14px;
-    margin-bottom: 16px;
-}
-
-.info-card {
-     background: var(--light);
-     padding: 27px;
-     border-radius: 15px;
-     border: 1px solid var(--border);
-     min-width: 0;
-}
-
-.info-row {
-     display: grid;
-     grid-template-columns: minmax(105px, 0.8fr) minmax(0, 1.5fr);
-     align-items: start;
-     gap: 12px 20px;
-     padding: 14px 0;
-     border-bottom: 1px solid #e9e3f1;
-     font-size: 14px;
-}
-
-.info-row:last-child {
-     border: none;
-}
-
-.info-row span:first-child {
-     color: var(--muted);
-}
-
-.info-row span:last-child {
-     font-weight: 700;
-     text-align: right;
-     overflow-wrap: anywhere;
-}
-
-/* EDUCATION */
-.education {
-    background: var(--light);
-}
-
-.timeline {
-    max-width: 700px;
-    margin: auto;
-}
-
-.timeline-item {
-    border-left: 2px solid #d8c7f5;
-    padding: 0 0 30px 28px;
-    position: relative;
-}
-
-.timeline-item::before {
-    content: "";
-    position: absolute;
-    left: -7px;
-    top: 7px;
-    width: 12px;
-    height: 12px;
-    border-radius: 50%;
-    background: var(--purple);
-}
-
-.timeline-item h3 {
-    font-size: 16px;
-}
-
-.timeline-item p {
-    color: var(--muted);
-    font-size: 13px;
-}
-
-.year {
-    color: var(--purple);
-    font-size: 12px;
-    font-weight: 700;
-}
-
-/* SKILLS */
-.skills-grid {
-    display: grid;
-    grid-template-columns: repeat(3,1fr);
-    gap: 18px;
-}
-
-.skill-card {
-    border: 1px solid var(--border);
-    border-radius: 13px;
-    padding: 25px;
-    background: white;
-    transition: .3s;
-}
-
-.skill-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 12px 30px #30204b10;
-    border-color: #d8c7f5;
-}
-
-.skill-icon {
-    font-size: 27px;
-    margin-bottom: 12px;
-}
-
-.skill-card h3 {
-    font-size: 15px;
-    margin-bottom: 7px;
-}
-
-.skill-card p {
-    color: var(--muted);
-    font-size: 12px;
-}
-
-/* PROJECTS */
-.projects {
-    background: var(--light);
-}
-
-.project-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 25px;
-}
-
-.project-card {
-    background: white;
-    padding: 0;
-    border: 1px solid var(--border);
-    border-radius: 16px;
-    transition: .3s;
-    display: flex;
-    flex-direction: column;
-    overflow: hidden;
-}
-
-.project-card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 12px 30px #30204b10;
-}
-
-/* Preview gambar proyek */
-.project-images-wrapper {
-    display: flex;
-    gap: 10px;
-    padding: 20px 20px 0;
-    background: #fff;
-    height: 220px;
-    overflow: hidden;
-}
-
-.project-images-wrapper img {
-    display: block;
-    width: 50%;
-    height: 100%;
-    object-fit: contain;
-    object-position: center;
-    background: transparent;
-    border: none;
-    border-radius: 0;
-}
-
-.project-images-wrapper img:only-child {
-    width: 100%;
-}
-
-/* Gambar laporan dapat diklik untuk melihat ukuran penuh */
-.project-image-link {
-    display: block;
-    width: 100%;
-    height: 100%;
-    min-width: 0;
-}
-.project-image-link img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    background: transparent;
-}
-.project-image-link:hover img {
-    opacity: .92;
-}
-.report-pdf-button {
-    display: inline-block;
-    margin-top: 2px;
-}
-
-/* SERTIFIKAT & PELATIHAN */
-.certificates-section {
-    position: relative;
-    overflow: hidden;
-    background: linear-gradient(180deg, #fbf9ff 0%, #f4effb 100%);
-}
-.certificates-section::before {
-    content: "";
-    position: absolute;
-    width: 340px;
-    height: 340px;
-    border: 1px solid #e4d8f5;
-    border-radius: 50%;
-    top: 100px;
-    right: -190px;
-    pointer-events: none;
-}
-.certificate-heading {
-    display: flex;
-    align-items: end;
-    justify-content: space-between;
-    gap: 25px;
-    margin-bottom: 35px;
-    position: relative;
-    z-index: 1;
-}
-.certificate-heading .eyebrow { color: var(--purple); font-size: 11px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; }
-.certificate-heading h2 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: clamp(26px, 4vw, 36px); line-height: 1.2; margin: 8px 0; }
-.certificate-heading p { color: var(--muted); font-size: 14px; max-width: 570px; }
-.certificate-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; position: relative; z-index: 1; }
-.certificate-card { display: grid; grid-template-columns: minmax(130px,  .85fr) minmax(0, 1.15fr); align-items: center; gap: 18px; min-width: 0; padding: 15px; background: rgba(255,255,255,.92); border: 1px solid #e9e0f5; border-radius: 18px; box-shadow: 0 8px 24px rgba(63, 40, 94, .045); transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
-.certificate-card:hover { transform: translateY(-4px); border-color: #cbb8eb; box-shadow: 0 16px 32px rgba(63, 40, 94, .10); }
-.certificate-thumb { min-width: 0; height: 145px; display: flex; align-items: center; justify-content: center; overflow: hidden; border-radius: 12px; background: #f5f1fa; }
-.certificate-thumb img { display: block; width: 100%; height: 100%; object-fit: contain; padding: 7px; }
-.certificate-info { min-width: 0; }
-.certificate-number { display: inline-block; margin-bottom: 8px; color: #8d70c4; font-size: 10px; font-weight: 800; letter-spacing: 1.3px; }
-.certificate-info h3 { margin-bottom: 7px; font-size: 14px; line-height: 1.45; overflow-wrap: anywhere; }
-.certificate-info p { color: var(--muted); font-size: 12px; line-height: 1.5; margin-bottom: 12px; }
-.certificate-open { color: var(--purple); font-size: 12px; font-weight: 800; }
-
-/* CONTACT */
-.contact { background: #f7f3fd; padding: 85px 0; scroll-margin-top: 75px; }
-.contact-frame { background: linear-gradient(135deg, #7955c8, #5a3a9e); border-radius: 20px; padding: 50px; color: #ffffff; max-width: 800px; margin: auto; text-align: left; box-shadow: 0 15px 40px rgba(121, 85, 200, 0.25); }
-.contact-eyebrow { color: #e0d4f5; font-size: 12px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; display: block; margin-bottom: 15px; }
-.contact-frame h2 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 36px; margin-bottom: 20px; color: #ffffff; }
-.contact-frame p { color: #f0eaff; font-size: 16px; line-height: 1.7; margin-bottom: 35px; max-width: 680px; }
-.contact-list { display: flex; flex-direction: column; gap: 15px; }
-.contact-item { display: flex; flex-direction: column; padding: 18px 24px; background: rgba(255, 255, 255, 0.12); border: 1px solid rgba(255, 255, 255, 0.25); border-radius: 14px; transition: all 0.3s ease; text-decoration: none; color: #ffffff; }
-.contact-item:hover { background: rgba(255, 255, 255, 0.2); transform: translateX(5px); }
-.contact-label { font-size: 15px; font-weight: 700; margin-bottom: 4px; }
-.contact-value { font-size: 15px; color: #f0eaff; word-break: break-all; }
-
-/* FOOTER */
-footer { background: #241c35; color: white; padding: 27px 0; text-align: center; }
-footer p { font-size: 12px; color: #c8bfd8; }
-
-/* RESPONSIVE */
-@media(max-width: 768px) {
-    .container { width: 90%; }
-    .menu-btn { display: block; }
-    .nav-links {
-        display: none;
-        position: absolute;
-        top: 75px;
-        left: 0;
-        width: 100%;
-        background: white;
-        padding: 20px;
-        flex-direction: column;
-        gap: 18px;
-        border-bottom: 1px solid var(--border);
-    }
-    .nav-links.show { display: flex; }
-    .hero { padding: 70px 0; }
-    .hero-content { grid-template-columns: 1fr; text-align: center; gap: 35px; }
-    .hero p { margin-left: auto; margin-right: auto; }
-    .buttons { justify-content: center; }
-    .profile-circle { width: 190px; height: 190px; font-size: 60px; }
-    .about-grid { grid-template-columns: 1fr; }
-    .info-card { width: 100%; padding: 22px; }
-    .info-row { grid-template-columns: minmax(95px, 0.75fr) minmax(0, 1.25fr); gap: 10px 14px; font-size: 13px; }
-    .skills-grid { grid-template-columns: repeat(2,1fr); }
-    .project-grid { grid-template-columns: 1fr; }
-    .report-card .project-content { padding: 20px; }
-    .report-preview-row { grid-template-columns: minmax(130px, 1fr) minmax(0, 1fr); }
-    .report-preview-link { height: 130px; }
-    .project-images-wrapper { padding: 10px; height: 190px; gap: 6px; }
-    .project-images-wrapper img { height: 100%; object-fit: contain; }
-    .certificate-heading { align-items: start; }
-    .certificate-grid { grid-template-columns: 1fr; gap: 14px; }
-    .certificate-thumb { height: 150px; }
-    section { padding: 65px 0; }
-    .contact-frame { padding: 35px 25px; }
-    .contact-frame h2 { font-size: 28px; }
-    .contact-frame p { font-size: 14px; }
-    .contact-item { padding: 15px 20px; }
-    .contact-label, .contact-value { font-size: 14px; }
-}
-
-@media(max-width: 420px) {
-    .info-card { padding: 18px; }
-    .info-row { grid-template-columns: 1fr; gap: 3px; }
-    .info-row span:last-child { text-align: left; }
-    .skills-grid { grid-template-columns: 1fr; }
-    .certificate-heading { display: block; }
-    .certificate-count { display: inline-block; margin-top: 18px; }
-    .certificate-card { grid-template-columns: 1fr; gap: 12px; }
-    .certificate-thumb { height: 190px; }
-    .hero h1 { font-size: 34px; }
+:root{--purple:#7955c8;--dark:#241c35;--muted:#777184;--light:#f8f6fc;--white:#fff;--border:#eee9f5}
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--white);color:var(--dark);line-height:1.7}
+a{text-decoration:none;color:inherit}
+.container{width:88%;max-width:1120px;margin:auto}
+nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:blur(15px);border-bottom:1px solid var(--border)}
+.nav-content{height:75px;display:flex;justify-content:space-between;align-items:center}
+.logo{font-family:'Plus Jakarta Sans',sans-serif;font-size:21px;font-weight:800;color:var(--purple)}
+.nav-links{display:flex;gap:28px;list-style:none}
+.nav-links a{font-size:13px;font-weight:600;color:#625b70;transition:.3s}
+.nav-links a:hover{color:var(--purple)}
+.menu-btn{display:none;border:0;background:none;color:var(--purple);font-size:25px;cursor:pointer}
+.hero{background:radial-gradient(circle at 85% 20%,#e9defd 0,transparent 30%),linear-gradient(135deg,#faf8ff,#f1ebfc);padding:105px 0}
+.hero-content{display:grid;grid-template-columns:1.5fr 1fr;align-items:center;gap:60px}
+.tag{display:inline-block;color:var(--purple);background:#eee6fc;padding:8px 16px;border-radius:30px;font-size:12px;font-weight:700;margin-bottom:23px}
+.hero h1{font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(34px,5vw,55px);line-height:1.2;margin-bottom:20px;letter-spacing:-1.5px}
+.hero h1 span{color:var(--purple)}
+.hero p{color:var(--muted);max-width:540px;font-size:15px;margin-bottom:30px}
+.buttons{display:flex;gap:13px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 22px;border-radius:9px;font-size:13px;font-weight:700;transition:.3s}
+.btn-primary{background:var(--purple);color:white;box-shadow:0 7px 20px #7955c833}
+.btn-primary:hover{transform:translateY(-3px);background:#6540b2}
+.btn-outline{border:1px solid #d8c9ef;color:var(--purple);background:white}
+.btn-outline:hover{background:#f1ebfc}
+.hero-art{display:flex;justify-content:center;align-items:center}
+.profile-circle{width:260px;height:260px;border-radius:50%;background:linear-gradient(135deg,#a98ce7,#7049bb);display:flex;justify-content:center;align-items:center;color:white;font-family:'Plus Jakarta Sans',sans-serif;font-size:80px;font-weight:800;box-shadow:0 25px 55px #7955c844;border:12px solid #ffffff99}
+section{padding:85px 0;scroll-margin-top:75px}
+.section-title{text-align:center;margin-bottom:45px}
+.section-title small{color:var(--purple);text-transform:uppercase;letter-spacing:2px;font-weight:800;font-size:11px}
+.section-title h2{font-family:'Plus Jakarta Sans',sans-serif;font-size:30px;margin-top:8px}
+.section-title p{color:var(--muted);font-size:14px;margin-top:8px}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+.about-text p{color:var(--muted);font-size:14px;margin-bottom:16px}
+.info-card{background:var(--light);padding:27px;border-radius:15px;border:1px solid var(--border);min-width:0}
+.info-row{display:grid;grid-template-columns:minmax(105px,.8fr) minmax(0,1.5fr);align-items:start;gap:12px 20px;padding:14px 0;border-bottom:1px solid #e9e3f1;font-size:14px}
+.info-row:last-child{border:0}
+.info-row span:first-child{color:var(--muted)}
+.info-row span:last-child{font-weight:700;text-align:right;overflow-wrap:anywhere}
+.education{background:var(--light)}
+.timeline{max-width:700px;margin:auto}
+.timeline-item{border-left:2px solid #d8c7f5;padding:0 0 30px 28px;position:relative}
+.timeline-item:before{content:"";position:absolute;left:-7px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--purple)}
+.timeline-item h3{font-size:16px}
+.timeline-item p{color:var(--muted);font-size:13px}
+.year{color:var(--purple);font-size:12px;font-weight:700}
+.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.skill-card{border:1px solid var(--border);border-radius:13px;padding:25px;background:white;transition:.3s}
+.skill-card:hover{transform:translateY(-5px);box-shadow:0 12px 30px #30204b10;border-color:#d8c7f5}
+.skill-icon{font-size:27px;margin-bottom:12px}
+.skill-card h3{font-size:15px;margin-bottom:7px}
+.skill-card p{color:var(--muted);font-size:12px}
+.projects{background:var(--light)}
+.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:25px;align-items:stretch}
+.project-card{background:#fff;border:1px solid var(--border);border-radius:16px;transition:.3s;display:flex;flex-direction:column;overflow:hidden;min-width:0}
+.project-card:hover{transform:translateY(-4px);box-shadow:0 12px 30px #30204b10;border-color:#e0d5f0}
+.project-images-wrapper{display:flex;align-items:center;justify-content:center;gap:12px;padding:18px 20px 0;background:#fff;height:220px;overflow:hidden}
+.project-images-wrapper img{display:block;width:calc(50% - 6px);height:100%;object-fit:contain;object-position:center;background:transparent;border:0;border-radius:0}
+.project-images-wrapper img:only-child{width:100%;height:100%;object-fit:contain}
+.project-image-link{display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-width:0;overflow:hidden}
+.project-image-link img{width:100%;height:100%;object-fit:contain;transition:transform .25s ease,opacity .25s ease}
+.project-image-link:hover img{transform:scale(1.025);opacity:.94}
+.project-content{display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:21px 23px 24px;flex:1}
+.project-type{display:inline-block;color:var(--purple);background:#f1ebfc;padding:5px 11px;border-radius:30px;font-size:11px;font-weight:700;line-height:1.4}
+.project-content h3{font-family:'Plus Jakarta Sans',sans-serif;font-size:16px;line-height:1.45;font-weight:700;color:var(--dark)}
+.project-content p{font-family:'DM Sans',sans-serif;color:var(--muted);font-size:13px;line-height:1.7;margin:0}
+.project-links-group{display:flex;gap:10px;flex-wrap:wrap;margin-top:5px}
+.project-link-outline{display:inline-flex;align-items:center;justify-content:center;padding:9px 15px;border:1px solid #d8c9ef;border-radius:8px;background:#fff;color:var(--purple);font-family:'DM Sans',sans-serif;font-size:12px;font-weight:700;line-height:1.4;transition:.25s}
+.project-link-outline:hover{background:var(--purple);border-color:var(--purple);color:#fff;transform:translateY(-2px)}
+.report-pdf-button{margin-top:0}
+.certificates-section{position:relative;overflow:hidden;background:linear-gradient(180deg,#fbf9ff 0%,#f4effb 100%)}
+.certificates-section:before{content:"";position:absolute;width:340px;height:340px;border:1px solid #e4d8f5;border-radius:50%;top:100px;right:-190px;pointer-events:none}
+.certificate-heading{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:35px;position:relative;z-index:1}
+.certificate-heading .eyebrow{color:var(--purple);font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+.certificate-heading h2{font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(26px,4vw,36px);line-height:1.2;margin:8px 0}
+.certificate-heading p{color:var(--muted);font-size:14px;max-width:570px}
+.certificate-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;position:relative;z-index:1}
+.certificate-card{display:grid;grid-template-columns:minmax(130px,.85fr) minmax(0,1.15fr);align-items:center;gap:18px;min-width:0;padding:15px;background:rgba(255,255,255,.92);border:1px solid #e9e0f5;border-radius:18px;box-shadow:0 8px 24px rgba(63,40,94,.045);transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.certificate-card:hover{transform:translateY(-4px);border-color:#cbb8eb;box-shadow:0 16px 32px rgba(63,40,94,.10)}
+.certificate-thumb{min-width:0;height:145px;display:flex;align-items:center;justify-content:center;overflow:hidden;border-radius:12px;background:#f5f1fa}
+.certificate-thumb img{display:block;width:100%;height:100%;object-fit:contain;padding:7px}
+.certificate-info{min-width:0}
+.certificate-number{display:inline-block;margin-bottom:8px;color:#8d70c4;font-size:10px;font-weight:800;letter-spacing:1.3px}
+.certificate-info h3{margin-bottom:7px;font-size:14px;line-height:1.45;overflow-wrap:anywhere}
+.certificate-info p{color:var(--muted);font-size:12px;line-height:1.5;margin-bottom:12px}
+.certificate-open{color:var(--purple);font-size:12px;font-weight:800}
+.contact{background:#f7f3fd;padding:85px 0;scroll-margin-top:75px}
+.contact-frame{background:linear-gradient(135deg,#7955c8,#5a3a9e);border-radius:20px;padding:50px;color:#fff;max-width:800px;margin:auto;text-align:left;box-shadow:0 15px 40px rgba(121,85,200,.25)}
+.contact-eyebrow{color:#e0d4f5;font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase;display:block;margin-bottom:15px}
+.contact-frame h2{font-family:'Plus Jakarta Sans',sans-serif;font-size:36px;margin-bottom:20px;color:#fff}
+.contact-frame p{color:#f0eaff;font-size:16px;line-height:1.7;margin-bottom:35px;max-width:680px}
+.contact-list{display:flex;flex-direction:column;gap:15px}
+.contact-item{display:flex;flex-direction:column;padding:18px 24px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:14px;transition:all .3s ease;text-decoration:none;color:#fff}
+.contact-item:hover{background:rgba(255,255,255,.2);transform:translateX(5px)}
+.contact-label{font-size:15px;font-weight:700;margin-bottom:4px}
+.contact-value{font-size:15px;color:#f0eaff;word-break:break-all}
+footer{background:#241c35;color:white;padding:27px 0;text-align:center}
+footer p{font-size:12px;color:#c8bfd8}
+@media(max-width:768px){
+.container{width:90%}.menu-btn{display:block}
+.nav-links{display:none;position:absolute;top:75px;left:0;width:100%;background:white;padding:20px;flex-direction:column;gap:18px;border-bottom:1px solid var(--border)}
+.nav-links.show{display:flex}.hero{padding:70px 0}.hero-content{grid-template-columns:1fr;text-align:center;gap:35px}
+.hero p{margin-left:auto;margin-right:auto}.buttons{justify-content:center}.profile-circle{width:190px;height:190px;font-size:60px}
+.about-grid{grid-template-columns:1fr}.info-card{width:100%;padding:22px}
+.info-row{grid-template-columns:minmax(95px,.75fr) minmax(0,1.25fr);gap:10px 14px;font-size:13px}
+.skills-grid{grid-template-columns:repeat(2,1fr)}.project-grid{grid-template-columns:1fr}
+.project-images-wrapper{height:205px;padding:15px 16px 0;gap:8px}
+.project-content{padding:19px 20px 22px}.certificate-heading{align-items:start}
+.certificate-grid{grid-template-columns:1fr;gap:14px}.certificate-thumb{height:150px}
+section{padding:65px 0}.contact-frame{padding:35px 25px}.contact-frame h2{font-size:28px}
+.contact-frame p{font-size:14px}.contact-item{padding:15px 20px}.contact-label,.contact-value{font-size:14px}
+}
+@media(max-width:420px){
+.info-card{padding:18px}.info-row{grid-template-columns:1fr;gap:3px}.info-row span:last-child{text-align:left}
+.skills-grid{grid-template-columns:1fr}.certificate-heading{display:block}
+.certificate-card{grid-template-columns:1fr;gap:12px}.certificate-thumb{height:190px}
+.hero h1{font-size:34px}.project-images-wrapper{height:185px}
 }
 </style>
 </head>
-
 <body>
-
-<nav>
-<div class="container nav-content">
-    <a href="#beranda" class="logo">DEA.</a>
-    <button class="menu-btn" onclick="toggleMenu()" aria-label="Buka menu">☰</button>
-    <ul class="nav-links" id="navLinks">
-        <li><a href="#beranda">Beranda</a></li>
-        <li><a href="#tentang">Tentang</a></li>
-        <li><a href="#pendidikan">Pendidikan</a></li>
-        <li><a href="#keahlian">Keahlian</a></li>
-        <li><a href="#proyek">Proyek</a></li>
-        <li><a href="#sertifikat">Sertifikat &amp; Pelatihan</a></li>
-        <li><a href="#kontak">Kontak</a></li>
-    </ul>
-</div>
-</nav>
-
-<!-- BERANDA -->
-<header class="hero" id="beranda">
-<div class="container hero-content">
-    <div>
-        <span class="tag">WELCOME TO MY PORTFOLIO</span>
-        <h1>Halo, saya <span>Dea Almira Indiastuti.</span></h1>
-        <p>Mahasiswa Sistem Informasi yang memiliki ketertarikan pada teknologi, pengembangan sistem informasi, dan dunia digital. Selamat datang di portofolio pribadi saya.</p>
-        <div class="buttons">
-            <a href="#proyek" class="btn btn-primary">Lihat Portofolio ↗</a>
-            <a href="#tentang" class="btn btn-outline">Tentang Saya</a>
-        </div>
-    </div>
-    <div class="hero-art">
-        <div class="profile-circle">DA</div>
-    </div>
-</div>
-</header>
-
-<!-- TENTANG -->
-<section id="tentang">
-<div class="container">
-    <div class="section-title">
-        <small>GET TO KNOW ME</small>
-        <h2>Tentang Saya</h2>
-        <p>Mengenal lebih dekat profil dan latar belakang saya.</p>
-    </div>
-    <div class="about-grid">
-        <div class="about-text">
-            <p>Perkenalkan, saya Dea Almira Indiastuti, mahasiswa Program Studi Sistem Informasi di Universitas Teknologi Digital Indonesia.</p>
-            <p>Melalui kegiatan perkuliahan dan berbagai tugas proyek, saya mempelajari proses analisis, perancangan, pengembangan, dan pengelolaan sistem informasi.</p>
-            <p>Website ini menjadi tempat untuk menampilkan dokumentasi pembelajaran, hasil proyek, laporan akademik, dan sertifikat.</p>
-        </div>
-        <div class="info-card">
-            <div class="info-row"><span>Nama</span><span>Dea Almira Indiastuti</span></div>
-            <div class="info-row"><span>Program Studi</span><span>Sistem Informasi</span></div>
-            <div class="info-row"><span>Pendidikan</span><span>Universitas Teknologi Digital Indonesia</span></div>
-        </div>
-    </div>
-</div>
-</section>
-
-<!-- PENDIDIKAN -->
-<section class="education" id="pendidikan">
-<div class="container">
-    <div class="section-title">
-        <small>MY JOURNEY</small>
-        <h2>Riwayat Pendidikan</h2>
-        <p>Perjalanan pendidikan yang telah ditempuh.</p>
-    </div>
-    <div class="timeline">
-        <div class="timeline-item"><span class="year">2012 – 2018</span><h3>SDN I Sendangagung</h3><p>Sekolah Dasar</p></div>
-        <div class="timeline-item"><span class="year">2018 – 2021</span><h3>SMP Negeri 2 Baturetno</h3><p>Sekolah Menengah Pertama</p></div>
-        <div class="timeline-item"><span class="year">2021 – 2024</span><h3>SMK Negeri 1 Giritontro</h3><p>Sekolah Menengah Kejuruan Jurusan Teknik Komputer dan Jaringan</p></div>
-        <div class="timeline-item"><span class="year">2024 – Sekarang</span><h3>Universitas Teknologi Digital Indonesia</h3><p>Program Studi Sistem Informasi</p></div>
-    </div>
-</div>
-</section>
-
-<!-- KEAHLIAN -->
-<section id="keahlian">
-<div class="container">
-    <div class="section-title">
-        <small>WHAT I LEARN</small>
-        <h2>Bidang Pembelajaran</h2>
-        <p>Beberapa bidang yang dipelajari selama perkuliahan.</p>
-    </div>
-    <div class="skills-grid">
-        <div class="skill-card"><div class="skill-icon">💻</div><h3>Web Development</h3><p>Pembelajaran pengembangan website menggunakan HTML, CSS, PHP, dan JavaScript.</p></div>
-        <div class="skill-card"><div class="skill-icon">🗄️</div><h3>Database</h3><p>Pemahaman basis data, pengolahan data, dan penggunaan MySQL.</p></div>
-        <div class="skill-card"><div class="skill-icon">📊</div><h3>Data Analysis</h3><p>Pembelajaran analisis dan pengolahan data untuk menghasilkan informasi.</p></div>
-        <div class="skill-card"><div class="skill-icon">🧩</div><h3>System Analysis</h3><p>Pembelajaran analisis kebutuhan dan perancangan sistem informasi.</p></div>
-        <div class="skill-card"><div class="skill-icon">🎨</div><h3>UI/UX Design</h3><p>Pembelajaran perancangan antarmuka dan pengalaman pengguna.</p></div>
-        <div class="skill-card"><div class="skill-icon">🔍</div><h3>Software Testing</h3><p>Pembelajaran pengujian perangkat lunak dan analisis kualitas sistem.</p></div>
-    </div>
-</div>
-</section>
-
-<!-- PROYEK -->
-<section class="projects" id="proyek">
-<div class="container">
-    <div class="section-title">
-        <small>MY WORK</small>
-        <h2>Proyek dan Laporan</h2>
-        <p>Dokumentasi hasil pembelajaran dan proyek akademik.</p>
-    </div>
-
-    <div class="project-grid">
-
-        <!-- Card 1: Analisis Faktor Status Gizi -->
-        <div class="project-card">
-            <div class="project-images-wrapper">
-                <a class="project-image-link" href="73_Analisis%20Faktor-Faktor%20yang%20Mempengaruhi%20Status%20Gizi.jpg" target="_blank" rel="noopener noreferrer" aria-label="Lihat gambar laporan analisis status gizi ukuran penuh">
-                    <img src="73_Analisis%20Faktor-Faktor%20yang%20Mempengaruhi%20Status%20Gizi.jpg" alt="Preview laporan analisis faktor-faktor yang memengaruhi status gizi">
-                </a>
-            </div>
-            <div class="project-content">
-                <span class="project-type">Data Analysis</span>
-                <h3>Analisis Faktor-Faktor yang Mempengaruhi Status Gizi</h3>
-                <p>Dokumentasi laporan analisis faktor-faktor yang memengaruhi status gizi.</p>
-                <div class="project-links-group">
-                    <a class="project-link-outline report-pdf-button" target="_blank" rel="noopener noreferrer" href="LAPORAN%20PBL%20DATA%20MINING_SMT%204.pdf">Lihat Laporan ↗</a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Card 2: Sistem Informasi Inventaris Barang -->
-        <div class="project-card">
-            <div class="project-images-wrapper">
-                <a class="project-image-link" href="62_SISTEM%20INFORMASI%20INVENTARIS%20BARANG%20LABORATORIUM.jpg" target="_blank" rel="noopener noreferrer" aria-label="Lihat gambar laporan inventaris ukuran penuh">
-                    <img src="62_SISTEM%20INFORMASI%20INVENTARIS%20BARANG%20LABORATORIUM.jpg" alt="Preview laporan Sistem Informasi Inventaris Barang Laboratorium">
-                </a>
-            </div>
-            <div class="project-content">
-                <span class="project-type">Sistem Informasi</span>
-                <h3>Sistem Informasi Inventaris Barang Laboratorium</h3>
-                <p>Dokumentasi laporan proyek Sistem Informasi Inventaris Barang Laboratorium.</p>
-                <div class="project-links-group">
-                    <a class="project-link-outline report-pdf-button" target="_blank" rel="noopener noreferrer" href="LAPORAN%20AKHIR%20PBL_PRAKTIKUM%20PEMROGRAMAN%20BACK-END.pdf">Lihat Laporan ↗</a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Card 3: E-Commerce -->
-        <div class="project-card">
-            <div class="project-images-wrapper">
-                <img src="Pemrograman%20Web%20Back-End%20E-Commerce(1).png" alt="E-Commerce Gambar 1">
-                <img src="Pemrograman%20Web%20Back-End%20E-Commerce(2).png" alt="E-Commerce Gambar 2">
-            </div>
-            <div class="project-content">
-                <span class="project-type">Web Development</span>
-                <h3>Maju Jaya Commerce</h3>
-                <p>Platform e-commerce modern yang menyediakan solusi belanja online aman dan terpercaya, lengkap dengan katalog produk, keranjang belanja, dan halaman checkout.</p>
-            </div>
-        </div>
-
-        <!-- Card 4: Sistem Akademik -->
-        <div class="project-card">
-            <div class="project-images-wrapper">
-                <img src="Aplikasi%20Sistem%20Akademik%20Sederhana(1).png" alt="Sistem Akademik Gambar 1">
-                <img src="Aplikasi%20Sistem%20Akademik%20Sederhana(2).png" alt="Sistem Akademik Gambar 2">
-            </div>
-            <div class="project-content">
-                <span class="project-type">Web Application</span>
-                <h3>Sistem Akademik Mahasiswa</h3>
-                <p>Aplikasi manajemen data mahasiswa yang memungkinkan pengguna untuk menambah, mengedit, dan menghapus data (CRUD) seperti NIM, Nama, Email, dan Angkatan.</p>
-            </div>
-        </div>
-
-        <!-- Card 5: Profil Program Studi -->
-        <div class="project-card">
-            <div class="project-images-wrapper">
-                <img src="Profil%20Program%20Studi%20Sistem%20Informasi(1).png" alt="Profil Prodi Gambar 1">
-                <img src="Profil%20Program%20Studi%20Sistem%20Informasi(2).png" alt="Profil Prodi Gambar 2">
-            </div>
-            <div class="project-content">
-                <span class="project-type">Landing Page</span>
-                <h3>Profil Program Studi Sistem Informasi</h3>
-                <p>Website statis yang berisi informasi lengkap mengenai program studi, visi misi, tujuan pembelajaran, serta informasi universitas.</p>
-            </div>
-        </div>
-
-        <!-- Card 6: UI/UX BeautySalon -->
-        <div class="project-card">
-            <div class="project-images-wrapper">
-                <img src="UI%20UX%20Sistem%20Booking%20Salon(1).png" alt="Beauty Salon Gambar 1">
-                <img src="UI%20UX%20Sistem%20Booking%20Salon(2).png" alt="Beauty Salon Gambar 2">
-            </div>
-            <div class="project-content">
-                <span class="project-type">Dashboard & Booking System</span>
-                <h3>UI/UX BeautySalon</h3>
-                <p>Desain UI/UX Sistem informasi manajemen salon kecantikan yang mencakup halaman pelanggan dan dashboard pemilik untuk mengelola booking serta melihat statistik pendapatan.</p>
-            </div>
-        </div>
-
-    </div>
-</div>
-</section>
-
-<!-- SERTIFIKAT DAN PELATIHAN -->
-<section class="certificates-section" id="sertifikat">
-<div class="container">
-    <div class="certificate-heading">
-        <div>
-            <span class="eyebrow">Perjalanan Belajar</span>
-            <h2>Sertifikat &amp; Pelatihan</h2>
-            <p>Kumpulan sertifikat dari kegiatan pembelajaran, pelatihan, seminar, dan pengembangan kompetensi yang pernah diikuti.</p>
-        </div>
-    </div>
-    <div class="certificate-grid">
-        <a class="certificate-card" href="01_Dea%20Almira%20Indiastuti.png" target="_blank" rel="noopener">
-            <div class="certificate-thumb"><img src="01_Dea%20Almira%20Indiastuti.png" alt="Sertifikat Dea Almira Indiastuti pertama"></div>
-            <div class="certificate-info"><span class="certificate-number">01 / SERTIFIKAT</span><h3>Sertifikat Kegiatan</h3><p>Dokumen sertifikat kegiatan dan pembelajaran.</p><span class="certificate-open">Lihat dokumen ↗</span></div>
-        </a>
-        <a class="certificate-card" href="02_Dea%20Almira%20Indiastuti.png" target="_blank" rel="noopener">
-            <div class="certificate-thumb"><img src="02_Dea%20Almira%20Indiastuti.png" alt="Sertifikat Dea Almira Indiastuti kedua"></div>
-            <div class="certificate-info"><span class="certificate-number">02 / SERTIFIKAT</span><h3>Sertifikat Kegiatan</h3><p>Dokumen pencapaian dan partisipasi kegiatan.</p><span class="certificate-open">Lihat dokumen ↗</span></div>
-        </a>
-        <a class="certificate-card" href="SERTIFIKAT%20MICROSOFT.jpg" target="_blank" rel="noopener">
-            <div class="certificate-thumb"><img src="SERTIFIKAT%20MICROSOFT.jpg" alt="Sertifikat Microsoft"></div>
-            <div class="certificate-info"><span class="certificate-number">03 / PELATIHAN</span><h3>Sertifikat Microsoft</h3><p>Pelatihan dan pengembangan keterampilan digital.</p><span class="certificate-open">Lihat dokumen ↗</span></div>
-        </a>
-        <a class="certificate-card" href="SERTIFIKAT%20SEMINAR.jpg" target="_blank" rel="noopener">
-            <div class="certificate-thumb"><img src="SERTIFIKAT%20SEMINAR.jpg" alt="Sertifikat Seminar Peluang dan Risiko Keuangan Digital"></div>
-            <div class="certificate-info"><span class="certificate-number">04 / SEMINAR</span><h3>Peluang dan Risiko Keuangan Digital</h3><p>Partisipasi dalam seminar mengenai keuangan digital.</p><span class="certificate-open">Lihat dokumen ↗</span></div>
-        </a>
-        <a class="certificate-card" href="Bisnis%20Berbasis%20Data.jpg" target="_blank" rel="noopener">
-            <div class="certificate-thumb"><img src="Bisnis%20Berbasis%20Data.jpg" alt="Sertifikat Bisnis Berbasis Data"></div>
-            <div class="certificate-info"><span class="certificate-number">05 / PELATIHAN</span><h3>Bisnis Berbasis Data</h3><p>Pembelajaran mengenai pemanfaatan data dalam bisnis.</p><span class="certificate-open">Lihat dokumen ↗</span></div>
-        </a>
-        <a class="certificate-card" href="Data%20Management%20Excellence.jpg" target="_blank" rel="noopener">
-            <div class="certificate-thumb"><img src="Data%20Management%20Excellence.jpg" alt="Sertifikat Data Management Excellence"></div>
-            <div class="certificate-info"><span class="certificate-number">06 / PELATIHAN</span><h3>Data Management Excellence</h3><p>Pengembangan wawasan dalam pengelolaan data.</p><span class="certificate-open">Lihat dokumen ↗</span></div>
-        </a>
-        <a class="certificate-card" href="SERTIFIKAT%20PESONA.jpg" target="_blank" rel="noopener">
-            <div class="certificate-thumb"><img src="SERTIFIKAT%20PESONA.jpg" alt="Sertifikat PESONA"></div>
-            <div class="certificate-info"><span class="certificate-number">07 / SERTIFIKAT</span><h3>Sertifikat PESONA</h3><p>Dokumen sertifikat kegiatan PESONA.</p><span class="certificate-open">Lihat dokumen ↗</span></div>
-        </a>
-    </div>
-</div>
-</section>
-
-<!-- KONTAK -->
-<section class="contact" id="kontak">
-<div class="container">
-    <div class="contact-frame">
-        <span class="contact-eyebrow">GET IN TOUCH</span>
-        <h2>Hubungi Saya</h2>
-        <p>Terima kasih telah melihat portofolio saya. Semoga perjalanan akademik yang terdokumentasi ini berguna, dan saya selalu terbuka untuk diskusi serta belajar bersama.</p>
-        <div class="contact-list">
-            <a href="https://wa.me/6285741942981" target="_blank" rel="noopener" class="contact-item">
-                <span class="contact-label">WhatsApp</span>
-                <span class="contact-value">0857-4194-2981</span>
-            </a>
-            <a href="mailto:dea.almira24@students.utdi.ac.id" class="contact-item">
-                <span class="contact-label">Email</span>
-                <span class="contact-value">dea.almira24@students.utdi.ac.id</span>
-            </a>
-            <a href="https://github.com/deaalmira" target="_blank" rel="noopener" class="contact-item">
-                <span class="contact-label">GitHub</span>
-                <span class="contact-value">https://github.com/deaalmira</span>
-            </a>
-        </div>
-    </div>
-</div>
-</section>
-
-<footer>
-<div class="container">
-    <p>© 2026 Dea Almira Indiastuti. All Rights Reserved.</p>
-    <p>Personal Portfolio | Sistem Informasi - UTDI</p>
-</div>
-</footer>
-
+<nav><div class="container nav-content">
+<a href="#beranda" class="logo">DEA.</a>
+<button class="menu-btn" onclick="toggleMenu()" aria-label="Buka menu">☰</button>
+<ul class="nav-links" id="navLinks">
+<li><a href="#beranda">Beranda</a></li><li><a href="#tentang">Tentang</a></li><li><a href="#pendidikan">Pendidikan</a></li><li><a href="#keahlian">Keahlian</a></li><li><a href="#proyek">Proyek</a></li><li><a href="#sertifikat">Sertifikat &amp; Pelatihan</a></li><li><a href="#kontak">Kontak</a></li>
+</ul></div></nav>
+<header class="hero" id="beranda"><div class="container hero-content"><div>
+<span class="tag">WELCOME TO MY PORTFOLIO</span><h1>Halo, saya <span>Dea Almira Indiastuti.</span></h1>
+<p>Mahasiswa Sistem Informasi yang memiliki ketertarikan pada teknologi, pengembangan sistem informasi, dan dunia digital. Selamat datang di portofolio pribadi saya.</p>
+<div class="buttons"><a href="#proyek" class="btn btn-primary">Lihat Portofolio ↗</a><a href="#tentang" class="btn btn-outline">Tentang Saya</a></div>
+</div><div class="hero-art"><div class="profile-circle">DA</div></div></div></header>
+<section id="tentang"><div class="container"><div class="section-title"><small>GET TO KNOW ME</small><h2>Tentang Saya</h2><p>Mengenal lebih dekat profil dan latar belakang saya.</p></div>
+<div class="about-grid"><div class="about-text"><p>Perkenalkan, saya Dea Almira Indiastuti, mahasiswa Program Studi Sistem Informasi di Universitas Teknologi Digital Indonesia.</p><p>Melalui kegiatan perkuliahan dan berbagai tugas proyek, saya mempelajari proses analisis, perancangan, pengembangan, dan pengelolaan sistem informasi.</p><p>Website ini menjadi tempat untuk menampilkan dokumentasi pembelajaran, hasil proyek, laporan akademik, dan sertifikat.</p></div>
+<div class="info-card"><div class="info-row"><span>Nama</span><span>Dea Almira Indiastuti</span></div><div class="info-row"><span>Program Studi</span><span>Sistem Informasi</span></div><div class="info-row"><span>Pendidikan</span><span>Universitas Teknologi Digital Indonesia</span></div></div></div></div></section>
+<section class="education" id="pendidikan"><div class="container"><div class="section-title"><small>MY JOURNEY</small><h2>Riwayat Pendidikan</h2><p>Perjalanan pendidikan yang telah ditempuh.</p></div><div class="timeline">
+<div class="timeline-item"><span class="year">2012 – 2018</span><h3>SDN I Sendangagung</h3><p>Sekolah Dasar</p></div>
+<div class="timeline-item"><span class="year">2018 – 2021</span><h3>SMP Negeri 2 Baturetno</h3><p>Sekolah Menengah Pertama</p></div>
+<div class="timeline-item"><span class="year">2021 – 2024</span><h3>SMK Negeri 1 Giritontro</h3><p>Sekolah Menengah Kejuruan Jurusan Teknik Komputer dan Jaringan</p></div>
+<div class="timeline-item"><span class="year">2024 – Sekarang</span><h3>Universitas Teknologi Digital Indonesia</h3><p>Program Studi Sistem Informasi</p></div>
+</div></div></section>
+<section id="keahlian"><div class="container"><div class="section-title"><small>WHAT I LEARN</small><h2>Bidang Pembelajaran</h2><p>Beberapa bidang yang dipelajari selama perkuliahan.</p></div><div class="skills-grid">
+<div class="skill-card"><div class="skill-icon">💻</div><h3>Web Development</h3><p>Pembelajaran pengembangan website menggunakan HTML, CSS, PHP, dan JavaScript.</p></div>
+<div class="skill-card"><div class="skill-icon">🗄️</div><h3>Database</h3><p>Pemahaman basis data, pengolahan data, dan penggunaan MySQL.</p></div>
+<div class="skill-card"><div class="skill-icon">📊</div><h3>Data Analysis</h3><p>Pembelajaran analisis dan pengolahan data untuk menghasilkan informasi.</p></div>
+<div class="skill-card"><div class="skill-icon">🧩</div><h3>System Analysis</h3><p>Pembelajaran analisis kebutuhan dan perancangan sistem informasi.</p></div>
+<div class="skill-card"><div class="skill-icon">🎨</div><h3>UI/UX Design</h3><p>Pembelajaran perancangan antarmuka dan pengalaman pengguna.</p></div>
+<div class="skill-card"><div class="skill-icon">🔍</div><h3>Software Testing</h3><p>Pembelajaran pengujian perangkat lunak dan analisis kualitas sistem.</p></div>
+</div></div></section>
+<section class="projects" id="proyek"><div class="container"><div class="section-title"><small>MY WORK</small><h2>Proyek dan Laporan</h2><p>Dokumentasi hasil pembelajaran dan proyek akademik.</p></div><div class="project-grid">
+<div class="project-card"><div class="project-images-wrapper"><a class="project-image-link" href="73_Analisis%20Faktor-Faktor%20yang%20Mempengaruhi%20Status%20Gizi.jpg" target="_blank" rel="noopener noreferrer" aria-label="Lihat gambar laporan analisis status gizi ukuran penuh"><img src="73_Analisis%20Faktor-Faktor%20yang%20Mempengaruhi%20Status%20Gizi.jpg" alt="Preview laporan analisis faktor-faktor yang memengaruhi status gizi"></a></div><div class="project-content"><span class="project-type">Data Analysis</span><h3>Analisis Faktor-Faktor yang Mempengaruhi Status Gizi</h3><p>Dokumentasi laporan analisis faktor-faktor yang memengaruhi status gizi.</p><div class="project-links-group"><a class="project-link-outline report-pdf-button" target="_blank" rel="noopener noreferrer" href="LAPORAN%20PBL%20DATA%20MINING_SMT%204.pdf">Lihat Laporan ↗</a></div></div></div>
+<div class="project-card"><div class="project-images-wrapper"><a class="project-image-link" href="62_SISTEM%20INFORMASI%20INVENTARIS%20BARANG%20LABORATORIUM.jpg" target="_blank" rel="noopener noreferrer" aria-label="Lihat gambar laporan inventaris ukuran penuh"><img src="62_SISTEM%20INFORMASI%20INVENTARIS%20BARANG%20LABORATORIUM.jpg" alt="Preview laporan Sistem Informasi Inventaris Barang Laboratorium"></a></div><div class="project-content"><span class="project-type">Sistem Informasi</span><h3>Sistem Informasi Inventaris Barang Laboratorium</h3><p>Dokumentasi laporan proyek Sistem Informasi Inventaris Barang Laboratorium.</p><div class="project-links-group"><a class="project-link-outline report-pdf-button" target="_blank" rel="noopener noreferrer" href="LAPORAN%20AKHIR%20PBL_PRAKTIKUM%20PEMROGRAMAN%20BACK-END.pdf">Lihat Laporan ↗</a></div></div></div>
+<div class="project-card"><div class="project-images-wrapper"><img src="Pemrograman%20Web%20Back-End%20E-Commerce(1).png" alt="E-Commerce Gambar 1"><img src="Pemrograman%20Web%20Back-End%20E-Commerce(2).png" alt="E-Commerce Gambar 2"></div><div class="project-content"><span class="project-type">Web Development</span><h3>Maju Jaya Commerce</h3><p>Platform e-commerce modern yang menyediakan solusi belanja online aman dan terpercaya, lengkap dengan katalog produk, keranjang belanja, dan halaman checkout.</p></div></div>
+<div class="project-card"><div class="project-images-wrapper"><img src="Aplikasi%20Sistem%20Akademik%20Sederhana(1).png" alt="Sistem Akademik Gambar 1"><img src="Aplikasi%20Sistem%20Akademik%20Sederhana(2).png" alt="Sistem Akademik Gambar 2"></div><div class="project-content"><span class="project-type">Web Application</span><h3>Sistem Akademik Mahasiswa</h3><p>Aplikasi manajemen data mahasiswa yang memungkinkan pengguna untuk menambah, mengedit, dan menghapus data (CRUD) seperti NIM, Nama, Email, dan Angkatan.</p></div></div>
+<div class="project-card"><div class="project-images-wrapper"><img src="Profil%20Program%20Studi%20Sistem%20Informasi(1).png" alt="Profil Prodi Gambar 1"><img src="Profil%20Program%20Studi%20Sistem%20Informasi(2).png" alt="Profil Prodi Gambar 2"></div><div class="project-content"><span class="project-type">Landing Page</span><h3>Profil Program Studi Sistem Informasi</h3><p>Website statis yang berisi informasi lengkap mengenai program studi, visi misi, tujuan pembelajaran, serta informasi universitas.</p></div></div>
+<div class="project-card"><div class="project-images-wrapper"><img src="UI%20UX%20Sistem%20Booking%20Salon(1).png" alt="Beauty Salon Gambar 1"><img src="UI%20UX%20Sistem%20Booking%20Salon(2).png" alt="Beauty Salon Gambar 2"></div><div class="project-content"><span class="project-type">Dashboard &amp; Booking System</span><h3>UI/UX BeautySalon</h3><p>Desain UI/UX Sistem informasi manajemen salon kecantikan yang mencakup halaman pelanggan dan dashboard pemilik untuk mengelola booking serta melihat statistik pendapatan.</p></div></div>
+</div></div></section>
+<section class="certificates-section" id="sertifikat"><div class="container"><div class="certificate-heading"><div><span class="eyebrow">Perjalanan Belajar</span><h2>Sertifikat &amp; Pelatihan</h2><p>Kumpulan sertifikat dari kegiatan pembelajaran, pelatihan, seminar, dan pengembangan kompetensi yang pernah diikuti.</p></div></div><div class="certificate-grid">
+<a class="certificate-card" href="01_Dea%20Almira%20Indiastuti.png" target="_blank" rel="noopener"><div class="certificate-thumb"><img src="01_Dea%20Almira%20Indiastuti.png" alt="Sertifikat Dea Almira Indiastuti pertama"></div><div class="certificate-info"><span class="certificate-number">01 / SERTIFIKAT</span><h3>Sertifikat Kegiatan</h3><p>Dokumen sertifikat kegiatan dan pembelajaran.</p><span class="certificate-open">Lihat dokumen ↗</span></div></a>
+<a class="certificate-card" href="02_Dea%20Almira%20Indiastuti.png" target="_blank" rel="noopener"><div class="certificate-thumb"><img src="02_Dea%20Almira%20Indiastuti.png" alt="Sertifikat Dea Almira Indiastuti kedua"></div><div class="certificate-info"><span class="certificate-number">02 / SERTIFIKAT</span><h3>Sertifikat Kegiatan</h3><p>Dokumen pencapaian dan partisipasi kegiatan.</p><span class="certificate-open">Lihat dokumen ↗</span></div></a>
+<a class="certificate-card" href="SERTIFIKAT%20MICROSOFT.jpg" target="_blank" rel="noopener"><div class="certificate-thumb"><img src="SERTIFIKAT%20MICROSOFT.jpg" alt="Sertifikat Microsoft"></div><div class="certificate-info"><span class="certificate-number">03 / PELATIHAN</span><h3>Sertifikat Microsoft</h3><p>Pelatihan dan pengembangan keterampilan digital.</p><span class="certificate-open">Lihat dokumen ↗</span></div></a>
+<a class="certificate-card" href="SERTIFIKAT%20SEMINAR.jpg" target="_blank" rel="noopener"><div class="certificate-thumb"><img src="SERTIFIKAT%20SEMINAR.jpg" alt="Sertifikat Seminar Peluang dan Risiko Keuangan Digital"></div><div class="certificate-info"><span class="certificate-number">04 / SEMINAR</span><h3>Peluang dan Risiko Keuangan Digital</h3><p>Partisipasi dalam seminar mengenai keuangan digital.</p><span class="certificate-open">Lihat dokumen ↗</span></div></a>
+<a class="certificate-card" href="Bisnis%20Berbasis%20Data.jpg" target="_blank" rel="noopener"><div class="certificate-thumb"><img src="Bisnis%20Berbasis%20Data.jpg" alt="Sertifikat Bisnis Berbasis Data"></div><div class="certificate-info"><span class="certificate-number">05 / PELATIHAN</span><h3>Bisnis Berbasis Data</h3><p>Pembelajaran mengenai pemanfaatan data dalam bisnis.</p><span class="certificate-open">Lihat dokumen ↗</span></div></a>
+<a class="certificate-card" href="Data%20Management%20Excellence.jpg" target="_blank" rel="noopener"><div class="certificate-thumb"><img src="Data%20Management%20Excellence.jpg" alt="Sertifikat Data Management Excellence"></div><div class="certificate-info"><span class="certificate-number">06 / PELATIHAN</span><h3>Data Management Excellence</h3><p>Pengembangan wawasan dalam pengelolaan data.</p><span class="certificate-open">Lihat dokumen ↗</span></div></a>
+<a class="certificate-card" href="SERTIFIKAT%20PESONA.jpg" target="_blank" rel="noopener"><div class="certificate-thumb"><img src="SERTIFIKAT%20PESONA.jpg" alt="Sertifikat PESONA"></div><div class="certificate-info"><span class="certificate-number">07 / SERTIFIKAT</span><h3>Sertifikat PESONA</h3><p>Dokumen sertifikat kegiatan PESONA.</p><span class="certificate-open">Lihat dokumen ↗</span></div></a>
+</div></div></section>
+<section class="contact" id="kontak"><div class="container"><div class="contact-frame"><span class="contact-eyebrow">GET IN TOUCH</span><h2>Hubungi Saya</h2><p>Terima kasih telah melihat portofolio saya. Semoga perjalanan akademik yang terdokumentasi ini berguna, dan saya selalu terbuka untuk diskusi serta belajar bersama.</p><div class="contact-list">
+<a href="https://wa.me/6285741942981" target="_blank" rel="noopener" class="contact-item"><span class="contact-label">WhatsApp</span><span class="contact-value">0857-4194-2981</span></a>
+<a href="mailto:dea.almira24@students.utdi.ac.id" class="contact-item"><span class="contact-label">Email</span><span class="contact-value">dea.almira24@students.utdi.ac.id</span></a>
+<a href="https://github.com/deaalmira" target="_blank" rel="noopener" class="contact-item"><span class="contact-label">GitHub</span><span class="contact-value">https://github.com/deaalmira</span></a>
+</div></div></div></section>
+<footer><div class="container"><p>© 2026 Dea Almira Indiastuti. All Rights Reserved.</p><p>Personal Portfolio | Sistem Informasi - UTDI</p></div></footer>
 <script>
-function toggleMenu() {
-    document.getElementById("navLinks").classList.toggle("show");
-}
-
-document.querySelectorAll(".nav-links a").forEach(link => {
-    link.addEventListener("click", () => {
-        document.getElementById("navLinks").classList.remove("show");
-    });
-});
+function toggleMenu(){document.getElementById("navLinks").classList.toggle("show")}
+document.querySelectorAll(".nav-links a").forEach(link=>{link.addEventListener("click",()=>{document.getElementById("navLinks").classList.remove("show")})});
 </script>
-
 </body>
 </html>
