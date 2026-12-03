@@ -382,29 +382,26 @@ section {
     box-shadow: 0 12px 30px #30204b10;
 }
 
+/* Wrapper Gambar (Diberi padding dan background putih agar bersih) */
 .project-images-wrapper {
     display: flex;
-    gap: 0; /* Menghilangkan jarak antar gambar agar full */
-    height: 240px; /* Tinggi area gambar diseragamkan */
-    background: #e9ecef;
-    border-bottom: 1px solid var(--border);
-    overflow: hidden; /* Memastikan gambar tidak keluar kotak */
+    gap: 10px;
+    padding: 20px 20px 0 20px; /* Jarak di atas dan samping */
+    background: white; /* Hilangkan abu-abu */
+    height: auto; /* Tinggi menyesuaikan gambar */
 }
 
 .project-images-wrapper img {
     width: 50%;
-    height: 100%;
-    object-fit: cover; /* Mengubah contain menjadi cover agar penuh tanpa ruang kosong */
-    object-position: top;
+    height: 180px; /* Batasi tinggi gambar agar seragam */
+    object-fit: contain; /* Agar gambar utuh tidak terpotong */
     display: block;
+    background-color: #f4f4f4; /* Memberi latar pada gambar itu sendiri (opsional, bisa dihilangkan) */
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
 }
 
-/* Agar ada batas tipis di tengah antara 2 gambar */
-.project-images-wrapper img:first-child {
-    border-right: 2px solid white;
-}
-
-/* Jika card hanya punya 1 gambar (seperti PDF), gambar akan memenuhi lebar */
+/* Jika card hanya punya 1 gambar (seperti PDF) */
 .project-images-wrapper img:only-child {
     width: 100%;
     border-right: none;
@@ -443,7 +440,7 @@ section {
     display: flex;
     gap: 10px;
     flex-wrap: wrap;
-    margin-top: auto; /* Mendorong tombol ke paling bawah */
+    margin-top: auto; 
 }
 
 .project-link {
@@ -552,7 +549,8 @@ footer p { font-size: 12px; color: #c8bfd8; }
     .info-row { grid-template-columns: minmax(95px, 0.75fr) minmax(0, 1.25fr); gap: 10px 14px; font-size: 13px; }
     .skills-grid { grid-template-columns: repeat(2,1fr); }
     .project-grid { grid-template-columns: 1fr; }
-    .project-images-wrapper { height: 180px; }
+    .project-images-wrapper { padding: 15px 15px 0 15px; }
+    .project-images-wrapper img { height: 140px; }
     .certificate-heading { align-items: start; }
     .certificate-grid { grid-template-columns: 1fr; gap: 14px; }
     .certificate-thumb { height: 150px; }
@@ -574,7 +572,6 @@ footer p { font-size: 12px; color: #c8bfd8; }
     .certificate-card { grid-template-columns: 1fr; gap: 12px; }
     .certificate-thumb { height: 190px; }
     .hero h1 { font-size: 34px; }
-    .project-images-wrapper { height: 140px; }
 }
 </style>
 </head>
@@ -685,9 +682,10 @@ footer p { font-size: 12px; color: #c8bfd8; }
 
     <div class="project-grid">
 
-        <!-- Card 1: Analisis Faktor Gizi + Data Mining (Dengan 1 Gambar PDF) -->
+        <!-- Card 1: Analisis Faktor Gizi + Data Mining -->
         <div class="project-card">
             <div class="project-images-wrapper">
+                <!-- GANTI GAMBAR INI DENGAN SCREENSHOT PDF LAPORAN GIZI ANDA -->
                 <img src="https://i.ibb.co.com/6Jc9Z9B/pdf-preview.png" alt="Preview Laporan Gizi">
             </div>
             <div class="project-content">
@@ -701,9 +699,10 @@ footer p { font-size: 12px; color: #c8bfd8; }
             </div>
         </div>
 
-        <!-- Card 2: Sistem Informasi Inventaris + Pemrograman Back-End (Dengan 1 Gambar PDF) -->
+        <!-- Card 2: Sistem Informasi Inventaris + Pemrograman Back-End -->
         <div class="project-card">
             <div class="project-images-wrapper">
+                <!-- GANTI GAMBAR INI DENGAN SCREENSHOT PDF LAPORAN INVENTARIS ANDA -->
                 <img src="https://i.ibb.co.com/6Jc9Z9B/pdf-preview.png" alt="Preview Laporan Inventaris">
             </div>
             <div class="project-content">
@@ -717,7 +716,7 @@ footer p { font-size: 12px; color: #c8bfd8; }
             </div>
         </div>
 
-        <!-- Card 3: E-Commerce (2 Gambar) -->
+        <!-- Card 3: E-Commerce -->
         <div class="project-card">
             <div class="project-images-wrapper">
                 <img src="Pemrograman%20Web%20Back-End%20E-Commerce(1).png" alt="E-Commerce Gambar 1">
@@ -730,7 +729,7 @@ footer p { font-size: 12px; color: #c8bfd8; }
             </div>
         </div>
 
-        <!-- Card 4: Sistem Akademik (2 Gambar) -->
+        <!-- Card 4: Sistem Akademik -->
         <div class="project-card">
             <div class="project-images-wrapper">
                 <img src="Aplikasi%20Sistem%20Akademik%20Sederhana(1).png" alt="Sistem Akademik Gambar 1">
@@ -743,7 +742,7 @@ footer p { font-size: 12px; color: #c8bfd8; }
             </div>
         </div>
 
-        <!-- Card 5: Profil Program Studi (2 Gambar) -->
+        <!-- Card 5: Profil Program Studi -->
         <div class="project-card">
             <div class="project-images-wrapper">
                 <img src="Profil%20Program%20Studi%20Sistem%20Informasi(1).png" alt="Profil Prodi Gambar 1">
@@ -756,12 +755,12 @@ footer p { font-size: 12px; color: #c8bfd8; }
             </div>
         </div>
 
-        <!-- Card 6: UI/UX BeautySalon (2 Gambar) -->
+        <!-- Card 6: UI/UX BeautySalon -->
         <div class="project-card">
             <div class="project-images-wrapper">
-                <!-- PASTIKAN NAMA FILE DI BAWAH INI SAMA PERSIS DENGAN YANG ADA DI FOLDER ANDA -->
-                <img src="UI%20UX%20System%20Booking%20Salon(1).png" alt="Beauty Salon Gambar 1">
-                <img src="UI%20UX%20System%20Booking%20Salon(2).png" alt="Beauty Salon Gambar 2">
+                <!-- PASTIKAN NAMA FILE EKSTENSINYA .jpg (HURUF KECIL) DAN SAMA PERSIS -->
+                <img src="UI%20UX%20System%20Booking%20Salon(1).jpg" alt="Beauty Salon Gambar 1">
+                <img src="UI%20UX%20System%20Booking%20Salon(2).jpg" alt="Beauty Salon Gambar 2">
             </div>
             <div class="project-content">
                 <span class="project-type">Dashboard & Booking System</span>
