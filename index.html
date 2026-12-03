@@ -384,20 +384,30 @@ section {
 
 .project-images-wrapper {
     display: flex;
-    gap: 5px;
-    height: 220px;
-    background: #f0f0f0;
-    padding: 10px;
+    gap: 0; /* Menghilangkan jarak antar gambar agar full */
+    height: 240px; /* Tinggi area gambar diseragamkan */
+    background: #e9ecef;
     border-bottom: 1px solid var(--border);
+    overflow: hidden; /* Memastikan gambar tidak keluar kotak */
 }
 
 .project-images-wrapper img {
     width: 50%;
     height: 100%;
-    object-fit: contain; /* Mengubah cover menjadi contain agar gambar tidak terpotong */
-    background-color: #fff;
-    border-radius: 8px;
-    border: 1px solid #ddd;
+    object-fit: cover; /* Mengubah contain menjadi cover agar penuh tanpa ruang kosong */
+    object-position: top;
+    display: block;
+}
+
+/* Agar ada batas tipis di tengah antara 2 gambar */
+.project-images-wrapper img:first-child {
+    border-right: 2px solid white;
+}
+
+/* Jika card hanya punya 1 gambar (seperti PDF), gambar akan memenuhi lebar */
+.project-images-wrapper img:only-child {
+    width: 100%;
+    border-right: none;
 }
 
 .project-content {
@@ -433,7 +443,7 @@ section {
     display: flex;
     gap: 10px;
     flex-wrap: wrap;
-    margin-top: 15px;
+    margin-top: auto; /* Mendorong tombol ke paling bawah */
 }
 
 .project-link {
@@ -675,11 +685,11 @@ footer p { font-size: 12px; color: #c8bfd8; }
 
     <div class="project-grid">
 
-        <!-- Card 1: Analisis Faktor Gizi + Data Mining (Sekarang dengan Gambar Placeholder) -->
+        <!-- Card 1: Analisis Faktor Gizi + Data Mining (Dengan 1 Gambar PDF) -->
         <div class="project-card">
             <div class="project-images-wrapper">
-                <!-- GANTI NAMA FILE INI DENGAN GAMBAR ASLI PROYEK GIZI ANDA -->
-                <img src="https://via.placeholder.com/400x300?text=Gambar+Analisis+Gizi" alt="Analisis Gizi">
+                <!-- GANTI GAMBAR INI DENGAN SCREENSHOT PDF LAPORAN GIZI ANDA -->
+                <img src="https://i.ibb.co.com/6Jc9Z9B/pdf-preview.png" alt="Preview Laporan Gizi">
             </div>
             <div class="project-content">
                 <span class="project-type">Data Analysis</span>
@@ -692,11 +702,11 @@ footer p { font-size: 12px; color: #c8bfd8; }
             </div>
         </div>
 
-        <!-- Card 2: Sistem Informasi Inventaris + Pemrograman Back-End (Sekarang dengan Gambar Placeholder) -->
+        <!-- Card 2: Sistem Informasi Inventaris + Pemrograman Back-End (Dengan 1 Gambar PDF) -->
         <div class="project-card">
             <div class="project-images-wrapper">
-                <!-- GANTI NAMA FILE INI DENGAN GAMBAR ASLI PROYEK INVENTARIS ANDA -->
-                <img src="https://via.placeholder.com/400x300?text=Gambar+Sistem+Inventaris" alt="Sistem Inventaris">
+                <!-- GANTI GAMBAR INI DENGAN SCREENSHOT PDF LAPORAN INVENTARIS ANDA -->
+                <img src="https://i.ibb.co.com/6Jc9Z9B/pdf-preview.png" alt="Preview Laporan Inventaris">
             </div>
             <div class="project-content">
                 <span class="project-type">Sistem Informasi</span>
@@ -709,7 +719,7 @@ footer p { font-size: 12px; color: #c8bfd8; }
             </div>
         </div>
 
-        <!-- Card 3: E-Commerce -->
+        <!-- Card 3: E-Commerce (2 Gambar) -->
         <div class="project-card">
             <div class="project-images-wrapper">
                 <img src="Pemrograman%20Web%20Back-End%20E-Commerce(1).png" alt="E-Commerce Gambar 1">
@@ -722,7 +732,7 @@ footer p { font-size: 12px; color: #c8bfd8; }
             </div>
         </div>
 
-        <!-- Card 4: Sistem Akademik -->
+        <!-- Card 4: Sistem Akademik (2 Gambar) -->
         <div class="project-card">
             <div class="project-images-wrapper">
                 <img src="Aplikasi%20Sistem%20Akademik%20Sederhana(1).png" alt="Sistem Akademik Gambar 1">
@@ -735,7 +745,7 @@ footer p { font-size: 12px; color: #c8bfd8; }
             </div>
         </div>
 
-        <!-- Card 5: Profil Program Studi -->
+        <!-- Card 5: Profil Program Studi (2 Gambar) -->
         <div class="project-card">
             <div class="project-images-wrapper">
                 <img src="Profil%20Program%20Studi%20Sistem%20Informasi(1).png" alt="Profil Prodi Gambar 1">
@@ -748,10 +758,10 @@ footer p { font-size: 12px; color: #c8bfd8; }
             </div>
         </div>
 
-        <!-- Card 6: UI/UX BeautySalon -->
+        <!-- Card 6: UI/UX BeautySalon (2 Gambar) -->
         <div class="project-card">
             <div class="project-images-wrapper">
-                <!-- GANTI NAMA FILE DI BAWAH INI JIKA MASIH BELUM MUNCUL -->
+                <!-- PASTIKAN NAMA FILE DI BAWAH INI SAMA PERSIS DENGAN YANG ADA DI FOLDER ANDA -->
                 <img src="UI%20UX%20System%20Booking%20Salon(1).png" alt="Beauty Salon Gambar 1">
                 <img src="UI%20UX%20System%20Booking%20Salon(2).png" alt="Beauty Salon Gambar 2">
             </div>
