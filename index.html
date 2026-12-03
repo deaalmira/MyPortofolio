@@ -382,34 +382,50 @@ section {
     box-shadow: 0 12px 30px #30204b10;
 }
 
-/* Preview gambar proyek: penuh, tanpa bingkai dan latar abu-abu */
+/* Preview gambar proyek */
 .project-images-wrapper {
     display: flex;
     gap: 10px;
-    padding: 0;
-    margin: 0;
-    background: #ffffff;
-    height: 210px;
+    padding: 20px 20px 0;
+    background: #fff;
+    height: 220px;
     overflow: hidden;
 }
 
 .project-images-wrapper img {
     display: block;
-    flex: 1 1 0;
-    width: 0;
-    min-width: 0;
+    width: 50%;
     height: 100%;
-    object-fit: cover;
+    object-fit: contain;
     object-position: center;
     background: transparent;
-    border: 0;
+    border: none;
     border-radius: 0;
 }
 
 .project-images-wrapper img:only-child {
-    flex: 1 1 100%;
     width: 100%;
-    object-fit: cover;
+}
+
+/* Gambar laporan dapat diklik untuk melihat ukuran penuh */
+.project-image-link {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+}
+.project-image-link img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background: transparent;
+}
+.project-image-link:hover img {
+    opacity: .92;
+}
+.report-pdf-button {
+    display: inline-block;
+    margin-top: 2px;
 }
 
 /* SERTIFIKAT & PELATIHAN */
@@ -495,8 +511,11 @@ footer p { font-size: 12px; color: #c8bfd8; }
     .info-row { grid-template-columns: minmax(95px, 0.75fr) minmax(0, 1.25fr); gap: 10px 14px; font-size: 13px; }
     .skills-grid { grid-template-columns: repeat(2,1fr); }
     .project-grid { grid-template-columns: 1fr; }
-    .project-images-wrapper { padding: 0; height: 190px; }
-    .project-images-wrapper img { height: 100%; object-fit: cover; }
+    .report-card .project-content { padding: 20px; }
+    .report-preview-row { grid-template-columns: minmax(130px, 1fr) minmax(0, 1fr); }
+    .report-preview-link { height: 130px; }
+    .project-images-wrapper { padding: 10px; height: 190px; gap: 6px; }
+    .project-images-wrapper img { height: 100%; object-fit: contain; }
     .certificate-heading { align-items: start; }
     .certificate-grid { grid-template-columns: 1fr; gap: 14px; }
     .certificate-thumb { height: 150px; }
@@ -628,36 +647,36 @@ footer p { font-size: 12px; color: #c8bfd8; }
 
     <div class="project-grid">
 
-        <!-- Card 1: Analisis Faktor Gizi + Data Mining -->
+        <!-- Card 1: Analisis Faktor Status Gizi -->
         <div class="project-card">
             <div class="project-images-wrapper">
-                <!-- GANTI GAMBAR INI DENGAN SCREENSHOT PDF LAPORAN GIZI ANDA -->
-                <img src="73_Analisis%20Faktor-Faktor%20yang%20Mempengaruhi%20Status%20Gizi.jpg" alt="Preview Laporan Gizi">
+                <a class="project-image-link" href="73_Analisis%20Faktor-Faktor%20yang%20Mempengaruhi%20Status%20Gizi.jpg" target="_blank" rel="noopener noreferrer" aria-label="Lihat gambar laporan analisis status gizi ukuran penuh">
+                    <img src="73_Analisis%20Faktor-Faktor%20yang%20Mempengaruhi%20Status%20Gizi.jpg" alt="Preview laporan analisis faktor-faktor yang memengaruhi status gizi">
+                </a>
             </div>
             <div class="project-content">
                 <span class="project-type">Data Analysis</span>
                 <h3>Analisis Faktor-Faktor yang Mempengaruhi Status Gizi</h3>
                 <p>Dokumentasi laporan analisis faktor-faktor yang memengaruhi status gizi.</p>
                 <div class="project-links-group">
-                    <a class="project-link" target="_blank" href="73_Analisis%20Faktor-Faktor%20yang%20Mempengaruhi%20Status%20Gizi.jpg">Lihat Laporan Analisis ↗</a>
-                    <a class="project-link-outline" target="_blank" href="LAPORAN%20PBL%20DATA%20MINING_SMT%204.pdf">Praktikum Data Mining ↗</a>
+                    <a class="project-link-outline report-pdf-button" target="_blank" rel="noopener noreferrer" href="LAPORAN%20PBL%20DATA%20MINING_SMT%204.pdf">Lihat Laporan ↗</a>
                 </div>
             </div>
         </div>
 
-        <!-- Card 2: Sistem Informasi Inventaris + Pemrograman Back-End -->
+        <!-- Card 2: Sistem Informasi Inventaris Barang -->
         <div class="project-card">
             <div class="project-images-wrapper">
-                <!-- GANTI GAMBAR INI DENGAN SCREENSHOT PDF LAPORAN INVENTARIS ANDA -->
-                <img src="62_SISTEM%20INFORMASI%20INVENTARIS%20BARANG%20LABORATORIUM.jpg" alt="Preview Laporan Inventaris">
+                <a class="project-image-link" href="62_SISTEM%20INFORMASI%20INVENTARIS%20BARANG%20LABORATORIUM.jpg" target="_blank" rel="noopener noreferrer" aria-label="Lihat gambar laporan inventaris ukuran penuh">
+                    <img src="62_SISTEM%20INFORMASI%20INVENTARIS%20BARANG%20LABORATORIUM.jpg" alt="Preview laporan Sistem Informasi Inventaris Barang Laboratorium">
+                </a>
             </div>
             <div class="project-content">
                 <span class="project-type">Sistem Informasi</span>
                 <h3>Sistem Informasi Inventaris Barang Laboratorium</h3>
                 <p>Dokumentasi laporan proyek Sistem Informasi Inventaris Barang Laboratorium.</p>
                 <div class="project-links-group">
-                    <a class="project-link" target="_blank" rel="noopener noreferrer" href="62_SISTEM%20INFORMASI%20INVENTARIS%20BARANG%20LABORATORIUM.jpg">Lihat Laporan Sistem ↗</a>
-                    <a class="project-link-outline" target="_blank" href="LAPORAN%20AKHIR%20PBL_PRAKTIKUM%20PEMROGRAMAN%20BACK-END.pdf">Praktikum Pemrograman Back-End ↗</a>
+                    <a class="project-link-outline report-pdf-button" target="_blank" rel="noopener noreferrer" href="LAPORAN%20AKHIR%20PBL_PRAKTIKUM%20PEMROGRAMAN%20BACK-END.pdf">Praktikum Pemrograman Back-End ↗</a>
                 </div>
             </div>
         </div>
@@ -704,8 +723,8 @@ footer p { font-size: 12px; color: #c8bfd8; }
         <!-- Card 6: UI/UX BeautySalon -->
         <div class="project-card">
             <div class="project-images-wrapper">
-                <img src="UI%20UX%20Sistem%20Booking%20Salon(1).webp" alt="Beauty Salon Gambar 1">
-                <img src="UI%20UX%20Sistem%20Booking%20Salon(2).webp" alt="Beauty Salon Gambar 2">
+                <img src="UI%20UX%20Sistem%20Booking%20Salon(1).png" alt="Beauty Salon Gambar 1">
+                <img src="UI%20UX%20Sistem%20Booking%20Salon(2).png" alt="Beauty Salon Gambar 2">
             </div>
             <div class="project-content">
                 <span class="project-type">Dashboard & Booking System</span>
