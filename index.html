@@ -382,11 +382,6 @@ section {
     box-shadow: 0 12px 30px #30204b10;
 }
 
-/* Style khusus untuk card tanpa gambar agar ada padding */
-.project-card.no-image {
-    padding: 25px;
-}
-
 .project-images-wrapper {
     display: flex;
     gap: 5px;
@@ -399,8 +394,8 @@ section {
 .project-images-wrapper img {
     width: 50%;
     height: 100%;
-    object-fit: cover;
-    object-position: top;
+    object-fit: contain; /* Mengubah cover menjadi contain agar gambar tidak terpotong */
+    background-color: #fff;
     border-radius: 8px;
     border: 1px solid #ddd;
 }
@@ -434,18 +429,18 @@ section {
     flex: 1; 
 }
 
-.project-link {
-    color: var(--purple);
-    font-size: 13px;
-    font-weight: 700;
-    display: inline-block;
-}
-
 .project-links-group {
     display: flex;
     gap: 10px;
     flex-wrap: wrap;
     margin-top: 15px;
+}
+
+.project-link {
+    color: var(--purple);
+    font-size: 13px;
+    font-weight: 700;
+    display: inline-block;
 }
 
 .project-link-outline {
@@ -680,29 +675,41 @@ footer p { font-size: 12px; color: #c8bfd8; }
 
     <div class="project-grid">
 
-        <!-- Card 1: Analisis Faktor Gizi + Data Mining (Tanpa Gambar) -->
-        <div class="project-card no-image">
-            <span class="project-type">Data Analysis</span>
-            <h3>Analisis Faktor-Faktor yang Mempengaruhi Status Gizi</h3>
-            <p>Dokumentasi laporan analisis faktor-faktor yang memengaruhi status gizi.</p>
-            <div class="project-links-group">
-                <a class="project-link" target="_blank" href="73_Analisis%20Faktor-Faktor%20yang%20Mempengaruhi%20Status%20Gizi.pdf">Lihat Laporan Analisis ↗</a>
-                <a class="project-link-outline" target="_blank" href="LAPORAN%20PBL%20DATA%20MINING_SMT%204.pdf">Praktikum Data Mining ↗</a>
+        <!-- Card 1: Analisis Faktor Gizi + Data Mining (Sekarang dengan Gambar Placeholder) -->
+        <div class="project-card">
+            <div class="project-images-wrapper">
+                <!-- GANTI NAMA FILE INI DENGAN GAMBAR ASLI PROYEK GIZI ANDA -->
+                <img src="https://via.placeholder.com/400x300?text=Gambar+Analisis+Gizi" alt="Analisis Gizi">
+            </div>
+            <div class="project-content">
+                <span class="project-type">Data Analysis</span>
+                <h3>Analisis Faktor-Faktor yang Mempengaruhi Status Gizi</h3>
+                <p>Dokumentasi laporan analisis faktor-faktor yang memengaruhi status gizi.</p>
+                <div class="project-links-group">
+                    <a class="project-link" target="_blank" href="73_Analisis%20Faktor-Faktor%20yang%20Mempengaruhi%20Status%20Gizi.pdf">Lihat Laporan Analisis ↗</a>
+                    <a class="project-link-outline" target="_blank" href="LAPORAN%20PBL%20DATA%20MINING_SMT%204.pdf">Praktikum Data Mining ↗</a>
+                </div>
             </div>
         </div>
 
-        <!-- Card 2: Sistem Informasi Inventaris + Pemrograman Back-End (Tanpa Gambar) -->
-        <div class="project-card no-image">
-            <span class="project-type">Sistem Informasi</span>
-            <h3>Sistem Informasi Inventaris Barang Laboratorium</h3>
-            <p>Dokumentasi laporan proyek Sistem Informasi Inventaris Barang Laboratorium.</p>
-            <div class="project-links-group">
-                <a class="project-link" target="_blank" rel="noopener noreferrer" href="62_SISTEM%20INFORMASI%20INVENTARIS%20BARANG%20LABORATORIUM.pdf">Lihat Laporan Sistem ↗</a>
-                <a class="project-link-outline" target="_blank" href="LAPORAN%20AKHIR%20PBL_PRAKTIKUM%20PEMROGRAMAN%20BACK-END.pdf">Praktikum Pemrograman Back-End ↗</a>
+        <!-- Card 2: Sistem Informasi Inventaris + Pemrograman Back-End (Sekarang dengan Gambar Placeholder) -->
+        <div class="project-card">
+            <div class="project-images-wrapper">
+                <!-- GANTI NAMA FILE INI DENGAN GAMBAR ASLI PROYEK INVENTARIS ANDA -->
+                <img src="https://via.placeholder.com/400x300?text=Gambar+Sistem+Inventaris" alt="Sistem Inventaris">
+            </div>
+            <div class="project-content">
+                <span class="project-type">Sistem Informasi</span>
+                <h3>Sistem Informasi Inventaris Barang Laboratorium</h3>
+                <p>Dokumentasi laporan proyek Sistem Informasi Inventaris Barang Laboratorium.</p>
+                <div class="project-links-group">
+                    <a class="project-link" target="_blank" rel="noopener noreferrer" href="62_SISTEM%20INFORMASI%20INVENTARIS%20BARANG%20LABORATORIUM.pdf">Lihat Laporan Sistem ↗</a>
+                    <a class="project-link-outline" target="_blank" href="LAPORAN%20AKHIR%20PBL_PRAKTIKUM%20PEMROGRAMAN%20BACK-END.pdf">Praktikum Pemrograman Back-End ↗</a>
+                </div>
             </div>
         </div>
 
-        <!-- Card 3: E-Commerce (Tanpa Tombol Link) -->
+        <!-- Card 3: E-Commerce -->
         <div class="project-card">
             <div class="project-images-wrapper">
                 <img src="Pemrograman%20Web%20Back-End%20E-Commerce(1).png" alt="E-Commerce Gambar 1">
@@ -715,7 +722,7 @@ footer p { font-size: 12px; color: #c8bfd8; }
             </div>
         </div>
 
-        <!-- Card 4: Sistem Akademik (Tanpa Tombol Link) -->
+        <!-- Card 4: Sistem Akademik -->
         <div class="project-card">
             <div class="project-images-wrapper">
                 <img src="Aplikasi%20Sistem%20Akademik%20Sederhana(1).png" alt="Sistem Akademik Gambar 1">
@@ -728,7 +735,7 @@ footer p { font-size: 12px; color: #c8bfd8; }
             </div>
         </div>
 
-        <!-- Card 5: Profil Program Studi (Tanpa Tombol Link) -->
+        <!-- Card 5: Profil Program Studi -->
         <div class="project-card">
             <div class="project-images-wrapper">
                 <img src="Profil%20Program%20Studi%20Sistem%20Informasi(1).png" alt="Profil Prodi Gambar 1">
@@ -741,10 +748,10 @@ footer p { font-size: 12px; color: #c8bfd8; }
             </div>
         </div>
 
-        <!-- Card 6: UI/UX BeautySalon (Tanpa Tombol Link) -->
+        <!-- Card 6: UI/UX BeautySalon -->
         <div class="project-card">
             <div class="project-images-wrapper">
-                <!-- Pastikan nama file di bawah ini sama persis dengan yang ada di folder Anda -->
+                <!-- GANTI NAMA FILE DI BAWAH INI JIKA MASIH BELUM MUNCUL -->
                 <img src="UI%20UX%20System%20Booking%20Salon(1).png" alt="Beauty Salon Gambar 1">
                 <img src="UI%20UX%20System%20Booking%20Salon(2).png" alt="Beauty Salon Gambar 2">
             </div>
